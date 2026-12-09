@@ -1,5 +1,5 @@
 /* 日中線しだれ桜並木ガイド - Service Worker（オフライン対応） */
-const VERSION = "v1-2026-09";
+const VERSION = "v2-2026-12-locales";
 const STATIC_CACHE = `kitakata-static-${VERSION}`;
 const PAGE_CACHE = `kitakata-pages-${VERSION}`;
 
@@ -63,6 +63,7 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
 
   if (isNavigation(request)) {
+    const fallbackPage = /^\/en(?:\/|$)/.test(url.pathname) ? "./en/index.html" : "./index.html";
     event.respondWith(
       fetch(request)
         .then((response) => {
@@ -71,7 +72,7 @@ self.addEventListener("fetch", (event) => {
           return response;
         })
         .catch(() =>
-          caches.match(request).then((cached) => cached || caches.match("./index.html").then((fallback) => fallback || Response.error())),
+          caches.match(request).then((cached) => cached || caches.match(fallbackPage).then((fallback) => fallback || Response.error())),
         ),
     );
     return;
