@@ -1,0 +1,48 @@
+.nearby-guide-module {
+  max-width: 760px;
+  margin-block: 2.5rem;
+}
+
+.nearby-guide-module h2 {
+  scroll-margin-top: 6rem;
+}
+
+.nearby-guide-module ol {
+  padding-inline-start: 1.6rem;
+}
+
+.nearby-guide-module li + li {
+  margin-block-start: .5rem;
+}
+
+.nearby-guide-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 1rem;
+}
+
+.nearby-guide-gallery figure {
+  margin: 0;
+}
+
+.nearby-guide-gallery img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.nearby-guide-gallery figcaption {
+  margin-block-start: .5rem;
+}
+
+.nearby-home-links {
+  margin-block-end: 1.75rem;
+}
+
+.nearby-home-links ul {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0;
+  gap: .5rem 1.25rem;
+  list-style: none;
+}
