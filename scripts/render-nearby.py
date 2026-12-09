@@ -6,6 +6,8 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlencode
 
+from nearby_guide_content import LEGACY_LOCATIONS, blocks, faq_items, map_url, update_existing
+
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
 DOMAIN = "https://kitakatasakura.com"
@@ -56,6 +58,7 @@ def document(lang, slug, title, description, body, extra="", *, preview):
 {alternates(slug)}<meta property="og:title" content="{escape(title)}">
 <meta property="og:description" content="{escape(description)}">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/nearby-guide.css">
 <style>.site-header{{color:var(--ink);background:rgba(246,241,231,.96);border-color:var(--line);box-shadow:0 8px 28px rgba(41,33,25,.07)}}.mobile-menu{{overflow-y:auto;overscroll-behavior:contain}}.mobile-menu a{{flex-shrink:0}}.destination-photo{{display:block;width:min(100%,680px);height:auto}}</style>
 {extra}
 </head>
@@ -75,7 +78,8 @@ def render_destination(record, lang, *, preview):
     name, location, highlight, timing, access, caution, contact, alt = ja if lang == "ja" else en
     area, sights, address, before, map_label, official, faq, directory, _ = LABELS[lang]
     image = f"/assets/images/nearby/{filename}"
-    map_url = "https://www.google.com/maps/search/?" + urlencode({"api": 1, "query": query})
+    maps = map_url(slug, query, ja[1])
+    about_html, visitor_html = blocks(slug, lang, name)
     title = f"{name}｜{area}" if lang == "ja" else f"{name} | {area}"
     markup = {
         "@context": "https://schema.org",
@@ -83,7 +87,7 @@ def render_destination(record, lang, *, preview):
         "name": name,
         "description": highlight,
         "url": DOMAIN + route(lang, slug),
-        "hasMap": map_url,
+        "hasMap": maps,
         "image": DOMAIN + image,
         "address": location,
     }
@@ -98,7 +102,7 @@ def render_destination(record, lang, *, preview):
     questions[0] = f"{name}の見どころは？" if lang == "ja" else f"What can I see at {name}?"
     faq_entries = "\n".join(
         f"<details><summary>{escape(question)}</summary><p>{escape(answer)}</p></details>"
-        for question, answer in zip(questions, answers, strict=True)
+        for question, answer in (*zip(questions, answers, strict=True), *faq_items(slug, lang))
     )
     photo_label = "写真の出典" if lang == "ja" else "Photo source"
     credit = (f' · <a href="{escape(photo_sources[0])}">{photo_label}</a>' if photo_sources else "")
@@ -111,6 +115,7 @@ def render_destination(record, lang, *, preview):
         access_link = f' · <a href="{escape(directions)}">{trail}</a>'
     body = f"""<h1 class="section-title">{escape(name)}</h1>
 <p>{escape(highlight)}</p>
+{about_html}
 <figure>
   <img class="destination-photo" src="{image}" alt="{escape(alt)}" width="{width}" height="{height}" decoding="async">
   <figcaption><a href="{escape(source)}">{escape(official)}</a>{credit}</figcaption>
@@ -120,7 +125,8 @@ def render_destination(record, lang, *, preview):
 <h2>{address}</h2>
 <p>{escape(location)}</p>
 <p>{escape(access)}</p>
-<p><a href="{escape(map_url)}">{map_label}</a>{access_link}</p>
+<p><a class="nearby-map" href="{escape(maps)}">{map_label}</a>{access_link}</p>
+{visitor_html}
 <h2>{before}</h2>
 <p>{escape(caution)}</p>
 <p>{escape(contact)}</p>
@@ -138,7 +144,7 @@ def write(lang, slug, content):
 
 def render_directory(records, lang, *, preview):
     area = LABELS[lang][0]
-    known = ("nitchu-line-museum", "shingu-kumano", "kitakata-kura-no-sato", "nicchu-dam")
+    known = LEGACY_LOCATIONS
     items = [(row[0], row[4 if lang == "ja" else 5][0]) for row in records]
     for slug in known:
         old = (PUBLIC / route(lang, slug).strip("/") / "index.html").read_text()
@@ -161,6 +167,9 @@ def main():
     for lang in LABELS:
         for record in records:
             write(lang, record[0], render_destination(record, lang, preview=preview))
+        for slug in LEGACY_LOCATIONS:
+            path = PUBLIC / route(lang, slug).strip("/") / "index.html"
+            write(lang, slug, update_existing(path.read_text(), slug, lang, preview=preview))
         write(lang, "", render_directory(records, lang, preview=preview))
 
 

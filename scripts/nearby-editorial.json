@@ -1,0 +1,684 @@
+{
+  "numanotaira": {
+    "ja": [
+      "喜多方市商工観光課が開花情報を案内します。福寿草の群落と朝倉の棚田が残る、農業が続く山あいの集落です。",
+      "春先は斜面の足元で黄色い福寿草を探し、次に棚田の段差と桜の枝ぶりを見比べましょう。花と桜の盛りは重ならない年もあります。",
+      "山都駅で帰りの移動手段を確保 → 山都町朝倉字東城の集落へ → 現地の案内が出ている区間だけを往復。",
+      "道端から花を撮るなら、斜面全体を一枚押さえてから望遠で花を切り取ると、群落の広がりが伝わります。",
+      [
+        "福寿草と棚田の桜を同じ日に見られますか？",
+        "開花期は一部重なりますが、年によって前後します。見たい花を決め、市の開花情報を確認して日を選びましょう。"
+      ]
+    ],
+    "en": [
+      "Kitakata’s Commerce and Tourism Division publishes bloom updates. This is a working mountain hamlet in Asakura, where adonis colonies grow near terraced paddies.",
+      "Begin with the yellow adonis on the slopes, then look at the steps in the rice terraces and the shape of the cherry branches. Peak bloom can fall on different dates.",
+      "Arrange a return ride from Yamato Station → head to the Higashijō area of Asakura → walk out and back along the signed viewing section.",
+      "From the road, take a wide shot of the slope first, then use a longer lens for flower details.",
+      [
+        "Can I catch adonis and terrace cherries on the same visit?",
+        "Their seasons can overlap, depending on the year. Use the city’s flowering updates to choose a date for the one you most want to see."
+      ]
+    ]
+  },
+  "fukiya-adonis": {
+    "ja": [
+      "花期と所在地の公式窓口は喜多方市商工観光課です。吹屋では高平の小さな区画を木道から観察できます。",
+      "群落は市の案内で約20アール。木道の縁から、黄色い福寿草が落ち葉の間に集まる様子を探せます。春が進むとカタクリが見られます。",
+      "上郷字高平へ → 現地表示の入口から木道に入る → 木道が濡れていたら歩幅を小さくして同じ入口へ戻る。",
+      "木道の途中から低い角度で撮ると、落ち葉と花の対比が出ます。通行を妨げる三脚は畳みましょう。",
+      [
+        "木道は濡れた日でも歩けますか？",
+        "通行止めの表示があれば引き返してください。通行できる日でも濡れた板は滑りやすいため、歩きやすい靴が向きます。"
+      ]
+    ],
+    "en": [
+      "Kitakata’s Commerce and Tourism Division lists the site and bloom dates. A boardwalk lets visitors view this small plot in Takahira.",
+      "The city describes a colony covering roughly 2,000 square metres. Look beside the boards for yellow adonis growing through leaf litter. Dogtooth violets appear later in spring.",
+      "Head to Takahira in Kamigō → use the signed boardwalk entrance → take shorter steps on wet boards and return to the same entrance.",
+      "Shoot low from the boardwalk to frame the yellow flowers against the leaves. Fold up a tripod whenever it would block the path.",
+      [
+        "Can I use the boardwalk when it is wet?",
+        "Turn back if it is closed. On days when it remains open, wear shoes with grip and take care on wet boards."
+      ]
+    ]
+  },
+  "raijin-flower-forest": {
+    "ja": [
+      "地域の住民が旧雷神山スキー場に花木を植え始めたのは2010年です。喜多方市商工観光課が花木の案内を公開しています。",
+      "旧ゲレンデの斜面を使った植栽です。春はレンギョウの黄色と桜の色を比べ、時期を変えるとツツジなど別の花が目に入ります。",
+      "高郷町上郷字梁窪を目印に到着 → 案内された通行部分から斜面を見る → 帰路は来た入口へ戻る。",
+      "斜面を横切る向きに構えると、手前の花木と後ろの林が重なります。斜面へ踏み込まず撮れる位置を選びましょう。",
+      [
+        "桜以外には何が咲きますか？",
+        "春はレンギョウやユキヤナギ、時期を変えればツツジも見られます。訪問日ごとに花の構成が変化します。"
+      ]
+    ],
+    "en": [
+      "Local residents began planting the former Raijinzan ski slope in 2010. Kitakata’s Commerce and Tourism Division publishes a guide to the plantings.",
+      "The former ski slope is the backdrop. Compare yellow forsythia with the cherry flowers in spring, then look for azaleas and other shrubs later in the year.",
+      "Find the site in Yanakubo, Kamigō → view the slope from signed walking areas → return to the entrance you used.",
+      "Shoot across the slope to layer the nearest flowering trees against the woodland behind them. Stay out of planted areas.",
+      [
+        "What flowers other than cherry blossoms might I see?",
+        "The plantings include forsythia, spirea and azaleas. Which is in bloom depends on when you visit."
+      ]
+    ]
+  },
+  "gotenba-park": {
+    "ja": [
+      "御殿場公園は喜多方市の公園です。かつては会津藩主が遊興や鷹狩りに使った場所で、市が現在の花の見頃を案内します。",
+      "春はソメイヨシノ、初夏は花しょうぶ。同じ公園でも花の高さが違うので、春は枝の重なり、初夏は花壇の奥行きが見どころです。",
+      "JR塩川駅を起点に御殿場四丁目17へ → 公園の通路で桜や花しょうぶを見る → 駅に戻る前に列車の時刻を確認。",
+      "花しょうぶの時期は通路の角から斜めに撮ると花壇の並びが分かります。株の間には入らないでください。",
+      [
+        "日中線のしだれ桜と同じ桜ですか？",
+        "御殿場公園の春の主役はソメイヨシノです。桜並木とは別の場所で、初夏には花しょうぶも見られます。"
+      ]
+    ],
+    "en": [
+      "Gotenba is a Kitakata municipal park. Aizu lords once used the site for recreation and falconry, and the city now publishes bloom guidance.",
+      "The Somei Yoshino cherries are overhead in spring, while Japanese irises line the lower beds in early summer. The two seasons call for very different views of the same park.",
+      "Start at JR Shiokawa Station → head to 4-17 Gotenba → follow the park paths and check the return train before leaving.",
+      "Frame the iris beds diagonally from a public path to show how they lie. Keep out of the planting beds.",
+      [
+        "Are these the same cherries as on the Nitchū Line walk?",
+        "Gotenba Park’s spring display is mainly Somei Yoshino cherries. The park is a separate stop and has Japanese irises in early summer."
+      ]
+    ]
+  },
+  "nadeki-katakuri": {
+    "ja": [
+      "市の山都総合支所が一ノ木の自然観光を案内します。撫木は集落から離れた野生のカタクリ群生地です。",
+      "花壇のように整列した植栽ではなく、斜面の木立の間にカタクリが点在します。花弁が後ろに反る花の形にも注目してください。",
+      "一ノ木の集落から市の案内にある大尺方面へ → 現地に通行可能な案内がある範囲だけ進む → 足元が悪ければ来た道を戻る。",
+      "葉やつぼみも含めて少し引いて撮ると、林の床と群生地の関係が伝わります。未整備の斜面には下りないでください。",
+      [
+        "山都駅からすぐですか？",
+        "一ノ木の集落からも約3km離れた場所です。駅から先の移動と、最後に通る道の状態を出発前に確認してください。"
+      ]
+    ],
+    "en": [
+      "The Yamato branch of Kitakata City provides visitor information for Ichinoki. Nadeki is a wild colony of dogtooth violets away from the main settlement.",
+      "Look for flowers between the trees on the slope, where they grow in patches. Notice how the petals curve back rather than opening flat.",
+      "From Ichinoki head towards Ōshaku as indicated by the city → continue only where local signs allow → retrace your approach if the footing deteriorates.",
+      "A wider frame including the leaves and buds shows how the flowers grow across the forest floor. Stay off the unimproved slope.",
+      [
+        "Is the colony close to Yamato Station?",
+        "It is about 3 km even from the Ichinoki settlement. Plan transport beyond the station and check the last stretch of road before leaving."
+      ]
+    ]
+  },
+  "toya-mountain": {
+    "ja": [
+      "喜多方市が峯側の花の時期を案内する標高580.6mの山です。登山道の通行案内は現地の表示を優先してください。",
+      "カタクリは山麓にまとまって咲きます。山頂を目指す前に、最初の登りで路肩の淡紫色の花を探すと、花だけを見たい場合の折返しを決めやすくなります。",
+      "高郷町峯の登山口 → 山麓の花の区間 → 体力と天候に余裕がある場合だけ先へ。花が目的なら同じ道で下山。",
+      "登山道が広がる場所から望遠で花を撮りましょう。花の斜面へ下りず、歩行者の通り道を空けてください。",
+      [
+        "花を見に山頂まで登る必要がありますか？",
+        "カタクリの群生地は山麓です。花を見るだけなら、登山道から観賞して早めに折り返す計画を立てられます。"
+      ]
+    ],
+    "en": [
+      "Kitakata City publishes bloom information for the Mine approach to this 580.6-metre mountain. Trail signs take priority when choosing a route.",
+      "Dogtooth violets grow near the base. Look for pale purple flowers on the first climb so you can decide whether to turn back after seeing the colony or continue towards the summit.",
+      "Begin at the Mine trailhead in Takasato → visit the lower flower section → continue only if energy and weather allow. Retrace the approach for a flower-only visit.",
+      "Use a longer lens from a wide part of the trail. Keep the route clear and stay off the flower slope.",
+      [
+        "Do I have to reach the summit to see the flowers?",
+        "The colony is near the foot of the mountain. You can plan an early turnaround after viewing it from the trail."
+      ]
+    ]
+  },
+  "sannokura-highland": {
+    "ja": [
+      "三ノ倉高原の花畑は喜多方市が開花と公開日程を案内し、スキー場と山小屋くららは喜多方市ふるさと振興株式会社が案内しています。",
+      "標高約650mのスキー場斜面を季節の花畑に使います。花のじゅうたんの先に会津盆地が開け、斜面の向きと地形が分かります。",
+      "山小屋くらら方面へ → 開花期の誘導で駐車 → 指定通路から高低差を感じる場所を選び、来た側の駐車場へ戻る。",
+      "指定通路から花畑を手前に、会津盆地を奥に入れて撮ると斜面の広がりが伝わります。",
+      [
+        "菜の花とヒマワリは一緒に見られますか？",
+        "菜の花は春、ヒマワリは夏の別の見頃です。駐車案内も時期ごとに確認してください。"
+      ]
+    ],
+    "en": [
+      "Kitakata City publishes opening and bloom dates for the flower fields. Kitakata Furusato Shinkō provides visitor information for the ski area and Kurara lodge.",
+      "Seasonal flowers occupy the ski slope at around 650 metres. Beyond the field the Aizu Basin opens out, which makes the slope and the surrounding terrain easy to read.",
+      "Navigate towards Kurara lodge → follow parking directions during the flower season → use the marked paths to find a view across the slope and return to your parking area.",
+      "Frame flowers in the foreground and the basin beyond from a marked path to show the scale of the hillside.",
+      [
+        "Do rapeseed and sunflowers bloom together?",
+        "Rapeseed is a spring display. The sunflowers are a separate summer visit, with their own access notices."
+      ]
+    ]
+  },
+  "oguni-marsh": {
+    "ja": [
+      "喜多方市は市側の林道とシャトルの状況を案内し、裏磐梯観光協会は北塩原村側の探勝路を案内します。湿原内は木道から観察します。",
+      "火山活動でできた沼の岸に湿原が広がります。ニッコウキスゲの花だけでなく、木道から水面と湿原の境がどう移るかも見てください。",
+      "北塩原村の雄子沢口 → せせらぎ探勝路 → 湿原の木道 → 同じ登山道へ。往復の登山時間を確保して出発します。",
+      "花と水面は木道の通行を妨げない位置から。木道を外れて湿原へ踏み込まないでください。",
+      [
+        "萩平駐車場を目的地にしてもよいですか？",
+        "市の案内では2027年度も萩平駐車場の開場予定はなく、北塩原村側の登山口から計画してください。"
+      ]
+    ],
+    "en": [
+      "Kitakata City publishes updates on the Kitakata road and shuttle. The Urabandai Tourism Association covers trail approaches from Kitashiobara. Use the boardwalk to view the marsh.",
+      "The wetland surrounds a lake formed by volcanic activity. As well as yellow daylilies, look at the changing boundary between open water and marsh from the boards.",
+      "Start at the Oshizawaguchi trailhead in Kitashiobara → take the Seseragi Trail → visit the marsh boardwalk → retrace the hiking trail. Budget time for both legs.",
+      "Photograph the flowers and water where you can leave room for other walkers. Keep the whole party on the boardwalk.",
+      [
+        "Should I navigate to the Hagidaira car park?",
+        "The city’s current notice says it will remain closed for fiscal 2027. Plan your hike from a Kitashiobara trailhead."
+      ]
+    ]
+  },
+  "komagata-buckwheat": {
+    "ja": [
+      "五合・常世のそば畑は農家が耕作している土地です。喜多方市商工観光課が地域の開花目安を掲載しています。",
+      "雄国山麓のそば畑と、下に開ける会津盆地を一緒に眺める場所です。空気が澄んでいれば、花の向こうに飯豊連峰が見えることがあります。",
+      "塩川町五合・常世へ → 安全に止まれる場所を探す → 公道側から眺め、車は農作業の動線に長く置かない。",
+      "手前の花畑と遠くの山を一緒に撮るなら、道路脇の安全な位置から横長に。収穫前の畑へは入らないでください。",
+      [
+        "夏と秋のどちらがそばの花の時期ですか？",
+        "市は夏そばと秋そばを別々に案内しています。種まきや天候で時期がずれるので、行く前にその季節の案内を確認してください。"
+      ]
+    ],
+    "en": [
+      "Farmers cultivate the buckwheat in Gogō and Tokoyo. Kitakata’s Commerce and Tourism Division publishes approximate flowering periods for the area.",
+      "The fields lie below Mount Oguni with the Aizu Basin opening beneath them. The Iide Range can appear beyond the flowers on clear days.",
+      "Head to Gogō and Tokoyo in Shiokawa → look for a legal, safe place to stop → view from the public road and leave farm access clear.",
+      "Frame the nearest fields and distant mountains together from a safe roadside spot. Keep out of the crops.",
+      [
+        "Is buckwheat in flower in summer or autumn?",
+        "The city lists separate summer and autumn bloom periods. Check the relevant season because sowing and weather can shift the dates."
+      ]
+    ]
+  },
+  "miyako-buckwheat": {
+    "ja": [
+      "宮古は山都町蓬莱のそば産地で、畑は地域の農家が耕作しています。季節の案内は喜多方市商工観光課から確認できます。",
+      "白い花の畑が斜面に囲まれて見えます。畑の奥に山の稜線が迫り、市街地に近い駒形とは別の山里の景観が楽しめます。",
+      "山都町蓬莱の宮古地区へ → 車を止められる場所があれば公道から畑を観察 → 運転者と帰りの乗車場所を決めておく。",
+      "広角で山の稜線まで入れると、狭い谷に畑が開く様子が伝わります。路肩が細い場所では撮影を見送りましょう。",
+      [
+        "花が咲く時期と新そばの時期は同じですか？",
+        "花を見たい場合は開花の案内を確認します。そばを食べる場合は、収穫時期だけで判断せず、目当ての店の営業や提供を確認してください。"
+      ]
+    ],
+    "en": [
+      "Miyako is a buckwheat-growing district of Hōrai, Yamato. Local farmers work the fields, and the city’s Commerce and Tourism Division publishes seasonal guidance.",
+      "The white flowers are framed by close mountain slopes. This has a more enclosed valley setting than the fields at Komagata nearer Shiokawa.",
+      "Head to Miyako in Hōrai → look from a public road only if you can stop safely → agree on a return pickup with your driver.",
+      "Include the ridge above the field in a wide frame to show how the valley opens. Skip a shot if the verge is too narrow.",
+      [
+        "Does flowering coincide with the new-season soba harvest?",
+        "Check bloom information for the fields. For a meal, ask the restaurant when it serves new-season soba and when it is open."
+      ]
+    ]
+  },
+  "ichinoto-railway-bridge": {
+    "ja": [
+      "橋はJR磐越西線の現役施設です。山都総合支所が橋の来歴やライトアップを案内しています。",
+      "1908年製作の部材を使い1910年に架設。切石を積んだ橋脚と中央のトラスを見比べると、約445mを支える仕組みが分かります。",
+      "JR山都駅 → 公道で一ノ戸川方面へ → 橋を見通せる公道上の安全な場所から見学 → 駅へ戻る。",
+      "川沿いの通行を妨げない側から横向きに撮ると橋脚の間隔が出ます。列車を撮る場合も線路には近づかないでください。",
+      [
+        "ライトアップは毎晩ですか？",
+        "市は年に数回の実施として紹介しています。夜景を目的にする場合は日程を確認してから出発してください。"
+      ]
+    ],
+    "en": [
+      "The bridge is part of JR’s active Ban’etsu West Line. The Yamato branch publishes its history and information on occasional lighting events.",
+      "The spans were manufactured in 1908 and installed in 1910. Compare the masonry piers with the central steel truss to see how the almost 445-metre crossing is supported.",
+      "From JR Yamato Station → take public roads towards the Ichinoto River → view from a safe public vantage point → return to the station.",
+      "A side-on view shows the spacing of the stone piers. Keep clear of the railway and leave space for others on roads and paths.",
+      [
+        "Is the bridge illuminated every night?",
+        "The city describes occasional events held a few times a year. Check the specific date if you are going for an evening photograph."
+      ]
+    ]
+  },
+  "uwazeki-terraces": {
+    "ja": [
+      "堰と里山を守る会などが水路や棚田を守っています。農業・保全活動の案内窓口は喜多方市山都総合支所です。",
+      "江戸時代中期に築かれたと伝わる本木上堰が斜面の田へ水を届けます。見晴らしの良い場所から、斜面を横切るように重なる田の縁に注目してください。",
+      "本木・早稲谷の石上峠地区へ → 現地で認められた道路上の見晴らしを探す → あぜや用水路に入らず戻る。",
+      "日差しが斜めなら段差が分かりやすくなります。車の通行を妨げない所から段を斜めに画面に入れましょう。",
+      [
+        "棚田を横切る散策路はありますか？",
+        "稲作と水路の維持が続く場所です。公道や案内された場所から観察し、あぜを近道に使わないでください。"
+      ]
+    ],
+    "en": [
+      "Local groups, including the canal and satoyama conservation association, help maintain the watercourse and terraces. Kitakata’s Yamato branch is the city contact.",
+      "The Motoki Uwazeki channel, traditionally dated to the middle Edo period, carries water to the hillside paddies. Look at how their edges stack across the slope.",
+      "Head to the Ishigami Pass area in Motoki and Wasedani → find a permitted roadside outlook → return without crossing the banks or approaching the irrigation channels.",
+      "Side light makes the steps easier to see. Frame them diagonally from where you can stand without impeding traffic.",
+      [
+        "Can I use the paddy banks as a walking route?",
+        "These terraces and channels are still in use. Watch from a public road or a spot indicated by local signs and avoid crossing on the banks."
+      ]
+    ]
+  },
+  "otaki-waterfall": {
+    "ja": [
+      "大滝への散策は喜多方市山都総合支所が案内します。御沢からの道は飯豊山の山麓にあり、雨のときは市が散策を控えるよう呼びかけています。",
+      "ブナ林を進んだ先で、約60mの滝が三段に分かれて落ちます。滝の白い筋と周りの岩の段差に注目してください。",
+      "御沢登山口 → ブナ林の遊歩道を約2km → 安全に立てる場所で見学 → 御沢へ戻る。増水時は引き返します。",
+      "乾いた安定した足場から三段が入る縦構図を試してください。構図を求めて川や濡れた岩へ移らないでください。",
+      [
+        "途中の沢を渡れそうにない場合は？",
+        "無理に渡らず引き返してください。御沢の入口から滝までは山の道で、雨や増水時の散策は市も控えるよう案内しています。"
+      ]
+    ],
+    "en": [
+      "Kitakata’s Yamato branch provides visitor guidance for Ōtaki. The access path from Misawa is in the foothills of Mount Iide, and the city advises against the walk in wet weather.",
+      "Beyond the beech forest the falls drop about 60 metres in three tiers. Look for the rock steps dividing the white streams of water.",
+      "Misawa trailhead → follow the forest path for about 2 km → view from stable ground → retrace the route. Turn back if the water is high.",
+      "Try a vertical frame that fits all three tiers from dry, stable footing. Keep off wet rocks and out of the stream.",
+      [
+        "What if a stream crossing looks difficult?",
+        "Turn back rather than attempting it. The approach is a mountain route, and the city advises against visiting in rain or high water."
+      ]
+    ]
+  },
+  "otazuki-district": {
+    "ja": [
+      "喜多方市都市整備課が小田付の保存地区を案内し、住民や建物の所有者が町並みを使いながら守っています。",
+      "1582年に町割が行われ、市や醸造が発展しました。通りに面した店蔵と、その奥にある主屋や土蔵の関係を、公開されている地区図と見比べてください。",
+      "市の保存地区図を開く → 小田付の通りへ → 大森家・小原酒造周辺を公道から見る → 公開中の店や施設だけに立ち寄る。",
+      "道路端から奥行きが出る斜めの構図で軒を並べます。車道の中央や住宅の敷地から撮らないでください。",
+      [
+        "保存地区の建物の中にも入れますか？",
+        "外観は公道から見られます。見学する場合は建物ごとの公開日や案内を確認し、住宅や非公開の蔵には入らないでください。"
+      ]
+    ],
+    "en": [
+      "Kitakata’s Urban Development Division publishes the preservation district guide. Residents and building owners help maintain the streetscape while continuing to use it.",
+      "The district was laid out in 1582 and developed around trade and brewing. Use the public district map to see how shop-front storehouses relate to main houses and other storehouses further back.",
+      "Open the city’s district map → walk into Otazuki → view the Ōmori property and Obara Brewery area from the street → enter only places open to visitors.",
+      "From the edge of the road, frame the eaves at an angle to show their depth. Keep out of the carriageway and private property.",
+      [
+        "Can I enter the buildings in the district?",
+        "View exteriors from the street. Check opening information for each building before entering and respect homes and closed buildings."
+      ]
+    ]
+  },
+  "kitakata-art-museum": {
+    "ja": [
+      "喜多方市の美術館です。展覧会、休館、車椅子の貸出といった来館情報は喜多方市美術館が案内します。",
+      "煉瓦の建物は蔵の町の景観になじみます。外では壁と開口部の形を見てから、館内の二つの展示室で開催中の作品を楽しんでください。",
+      "押切二丁目の美術館入口 → 受付で開催中の展示を確認 → 順路で展示室を回る → 時間があれば近くの蔵の里へ。",
+      "館内の撮影はできません。外から入口と煉瓦壁を一枚に収め、来館者が写らないよう構えましょう。",
+      [
+        "蔵の里と一緒に見学できますか？",
+        "どちらも押切二丁目ですが、入口と開館案内は別です。両方へ行く場合は美術館の展示替えと蔵の里の開館日を別々に確認しましょう。"
+      ]
+    ],
+    "en": [
+      "This is Kitakata’s municipal art museum. The museum provides visitor information on exhibitions, closing days and loan wheelchairs.",
+      "The brick exterior fits the storehouse town. Look first at the wall and its openings, then see what is on in the two galleries inside.",
+      "Enter at Oshikiri 2-chome → check the current exhibition at reception → follow the gallery route → continue to nearby Kura no Sato if time allows.",
+      "Photography is prohibited in the galleries. From outside, frame the entry and the brickwork together without including people arriving.",
+      [
+        "Can I combine the art museum with Kura no Sato?",
+        "Both are in Oshikiri 2-chome and have separate entrances and hours. Check gallery changeover closures and the storehouse museum’s schedule independently."
+      ]
+    ]
+  },
+  "kitakata-folklore-museum": {
+    "ja": [
+      "喜多方市教育委員会文化課の施設で、展示は市立図書館の3階にあります。",
+      "民具は用途に注目すると見やすくなります。暮らしの道具に残る使い跡と、遺跡から出た土器の形を見比べて、生活の違いを捉えてください。",
+      "柳原の市立図書館入口 → 館内表示で3階へ → 民具と考古資料を順に見る → 同じ入口から出る。",
+      "展示の撮影可否は館内表示か受付で確認してください。撮影できる場合は照明の反射が少ない位置から、ケースに触れずに観察します。",
+      [
+        "図書館とは別棟ですか？",
+        "同じ建物の3階です。図書館の開館時間と資料展示室の見学時間が同じとは限らないので、文化課の案内を使ってください。"
+      ]
+    ],
+    "en": [
+      "Kitakata City’s Board of Education lists this collection, which occupies the third floor of the city library.",
+      "Read the labels for how the implements were used. Compare signs of wear on everyday tools with the shapes of earthenware from archaeological sites.",
+      "Enter the city library in Yanagihara → follow signs to the third floor → see the folk and archaeological exhibits → leave through the library entrance.",
+      "Check signs or ask staff before photographing exhibits. Where photography is allowed, look for an angle with less glare without touching the cases.",
+      [
+        "Is the folk museum in a separate building from the library?",
+        "It is on the third floor of the library building. Use the Culture Division’s listing for the museum’s own visiting hours."
+      ]
+    ]
+  },
+  "yamato-folklore-museum": {
+    "ja": [
+      "喜多方市の民俗資料館です。山都総合支所住民課が事前連絡を受け付けます。",
+      "街道や花を見に行く前に、地域で使われた日用品や年中行事の道具を見ると、山都の暮らしを具体的に捉えられます。",
+      "訪問日時を電話で決める → 上ノ原道西907-1に到着 → 案内された入口から見学 → 山都駅側へ戻る。",
+      "展示を撮影してよければ、道具の持ち手や形が分かる角度を選びます。写す前に係員に確認してください。",
+      [
+        "道具の資料館とそば資料館を同時に回れますか？",
+        "別施設です。民俗資料館の見学は事前連絡が必要なので、まず訪問時間を確保してから、そば資料館を組み合わせてください。"
+      ]
+    ],
+    "en": [
+      "This is a municipal folk museum. The Yamato Resident Affairs Division handles advance arrangements.",
+      "Everyday utensils and objects associated with annual customs offer a perspective on Yamato that complements its trails and seasonal flowers.",
+      "Arrange your visit by phone → arrive at 907-1 Kaminohara Michinishi → use the entrance given by staff → head back towards Yamato Station.",
+      "If staff allow photography, frame an object so its handle or shape is clear. Ask before taking a photograph.",
+      [
+        "Can I see the folk museum and soba museum on the same trip?",
+        "They are in separate buildings. Arrange the folk museum appointment first, then check the soba museum’s hours."
+      ]
+    ]
+  },
+  "iide-mountain-museum": {
+    "ja": [
+      "飯豊山寄覧所館は喜多方市の文化施設です。来館の事前連絡は山都総合支所住民課で受け付けています。",
+      "一ノ木の集落で飯豊山との関わりを知る立ち寄り先です。館内では道具や資料の説明を確認し、山に入る前後の暮らしとのつながりに目を向けましょう。",
+      "開館日と見学時間を電話で決める → 一ノ木字中小屋乙へ → 館を見学 → 登山口に向かう場合は交通と通行を別に確認。",
+      "館内を撮る場合は先に係員へ。展示室の梁や道具を一緒に写すと空間との関係が伝わります。",
+      [
+        "冬の登山のついでに寄れますか？",
+        "市の案内では11月から翌年4月末まで休館です。冬の行程に組み込まず、見学は開館期間の事前連絡で手配してください。"
+      ]
+    ],
+    "en": [
+      "The Mount Iide Visitor Museum is a Kitakata cultural facility. Contact the Yamato Resident Affairs Division before visiting.",
+      "The museum offers a stop in Ichinoki for learning about the community’s connection to Mount Iide. Read the object labels for links to life around the mountain.",
+      "Confirm an opening date and appointment by phone → go to Nakagoya-otsu in Ichinoki → visit the museum → check road and trail access separately if continuing to the mountain.",
+      "Ask staff before taking photographs inside. If permitted, framing the beams alongside the exhibits can show how the display occupies the room.",
+      [
+        "Can I stop in as part of a winter trip?",
+        "It closes from November through April. Arrange a visit during the opening season instead."
+      ]
+    ]
+  },
+  "takasato-local-history": {
+    "ja": [
+      "高郷郷土資料館は喜多方市の施設です。高郷総合支所住民課が見学の連絡を受けます。",
+      "高郷の生活資料をまとまって見られます。道具を一つずつ見たあと、展示のまとまりから生活と仕事の違いを読み取ると見学しやすくなります。",
+      "電話で予約 → 上郷字天神後戊417へ → 案内された展示を見学。化石の展示を見たい場合は西羽賀の施設へ別に移動。",
+      "撮影できるか受付で確認し、許可された場合は用途の異なる道具を一つの画面に入れてみましょう。",
+      [
+        "化石も同じ展示室で見られますか？",
+        "郷土資料館は地域の暮らしの資料が中心で、クジラや海牛の化石展示は西羽賀のカイギュウランドです。"
+      ]
+    ],
+    "en": [
+      "Kitakata City provides this museum. The Takasato Resident Affairs Division handles appointments.",
+      "The collection brings together objects from daily life in Takasato. Look at individual implements first, then read the group displays to distinguish domestic life from local work.",
+      "Call ahead → go to 417 Tenjin’ushiro-bo in Kamigō → see the exhibits as directed. For fossils, make a separate stop in Nishihaga.",
+      "Ask about photography first. If staff allow it, a frame of tools used for different jobs can show the contrasts in the display.",
+      [
+        "Can I see the local fossils in the same room?",
+        "This museum focuses on material from local life. The whale and sea cow exhibits are at Kaigyu Land in Nishihaga."
+      ]
+    ]
+  },
+  "iide-soba-centre": {
+    "ja": [
+      "飯豊とそばの里センターは喜多方市の観光施設です。見学、そば打ち体験、食事の受付はセンターで案内しています。",
+      "そば資料館は山都そばと飯豊山を紹介し、そば伝承館では地元のそば粉を使う食文化を味わえます。二つの建物で役割が違うのがポイントです。",
+      "山都駅から沢田のセンターへ → 資料館でそばと地域の歴史を見る → 伝承館へ。体験をする場合は事前に予約。",
+      "建物名の案内を入れて外観を撮ると、どちらの施設を写したか分かります。食事中の来館者が写らないよう配慮してください。",
+      [
+        "展示を見るだけでも予約が必要ですか？",
+        "市は特にそば打ちを予約制として案内しています。展示だけなら、予定日の開館情報を施設に確認してください。"
+      ]
+    ],
+    "en": [
+      "This is a Kitakata visitor facility. The centre handles inquiries about the museum, noodle-making workshops and dining.",
+      "The museum introduces Yamato soba and Mount Iide. The heritage dining building offers the local buckwheat noodles themselves. Each building tells a different part of the story.",
+      "Head from Yamato Station to the centre in Sawada → see the museum’s exhibits → go to the dining building. Book a workshop ahead if you want to try making noodles.",
+      "Include the building sign to show which part of the centre you photographed. Keep diners out of the frame.",
+      [
+        "Do I need a reservation just to see the museum?",
+        "The city specifically lists a reservation for the noodle-making activity. Confirm the museum’s opening on the day you intend to visit."
+      ]
+    ]
+  },
+  "kaigyu-land-takasato": {
+    "ja": [
+      "喜多方市が旧高郷第一小学校を活用して運営する交流・展示施設です。発掘体験の受付はカイギュウランドたかさとに連絡してください。",
+      "学校を転用した建物で、地層、貝、クジラ、海牛を順に学べます。貝化石から哺乳類へと見ていくと、海が広がっていた高郷を想像しやすくなります。",
+      "西羽賀の旧小学校入口 → 地層展示 → 貝とクジラ → 海牛展示。発掘の予約がある場合は受付から指定場所へ。",
+      "展示を撮影してよければ、化石名が入る角度で撮ると後から種類を見分けられます。フラッシュの可否は館内表示に従います。",
+      [
+        "発掘をしなくても見学できますか？",
+        "地層、貝、クジラ、海牛の展示があり、見学だけで回れます。体験発掘は先に予約してください。"
+      ]
+    ],
+    "en": [
+      "Kitakata City operates this exhibition and community facility in the former Takasato First Elementary School. Contact the centre to book a fossil dig.",
+      "The repurposed school houses galleries on strata, shells, whales and sea cows. Moving from shell fossils to marine mammals helps bring Takasato’s former sea into focus.",
+      "Enter the former school in Nishihaga → visit the strata, shell and whale displays → finish at the sea cow exhibit. For a booked dig, follow reception directions.",
+      "If photography is allowed, keep the specimen label in frame so you can identify it later. Follow signs about flash.",
+      [
+        "Can I visit without joining a fossil dig?",
+        "You can see the strata, shell, whale and sea cow galleries on their own. Reserve in advance if you want to dig."
+      ]
+    ]
+  },
+  "wakaki-brick-storehouse": {
+    "ja": [
+      "若喜商店が店舗と蔵を管理しています。店舗奥の蔵は1904年に三津谷のレンガを使って建てられました。",
+      "赤レンガの外観と、縞柿の木目を見せる和風の座敷が対照的です。展示室からガラス越しに座敷のしつらえを観察してください。",
+      "三丁目交差点の若喜商店 → 店員に蔵の見学を確認 → 店舗奥の展示室へ → 開放されている通路で戻る。",
+      "許可された庭側からレンガの外壁を斜めに見ると奥行きが出ます。ガラス越しに撮る場合は照明の反射に気をつけてください。",
+      [
+        "縞柿の間に入れますか？",
+        "商店の案内では展示室のガラス越しに見る造りです。木目を眺めるときは他の見学者に場所を譲りましょう。"
+      ]
+    ],
+    "en": [
+      "Wakaki Shoten manages the shop and its storehouses. The brick building behind the shop was built in 1904 using bricks from Mitsuya.",
+      "Red brick outside contrasts with a Japanese-style room finished in striped persimmon wood. View the room through the glass from the display area.",
+      "Start at the shop at the Sanchome intersection → ask about access to the storehouse → visit the rear display area → return along the open passage.",
+      "An angled view from the permitted garden side brings out the brickwork. Where indoor photography is allowed, watch for reflections in the glass.",
+      [
+        "Can I enter the striped-persimmon room?",
+        "The shop describes viewing it through glass from the exhibition area. Leave room for others when stopping to look at the wood grain."
+      ]
+    ]
+  },
+  "yamato-gawa-museum": {
+    "ja": [
+      "大和川酒造店が旧醸造施設を公開しています。現在の館名は大和川ミュージアム四方で、旧称は北方風土館です。",
+      "江戸蔵には雪国の建物らしい太い梁が残ります。大正蔵は酒の貯蔵に、昭和蔵は仕込みに使われ、今は展示や催しに活用されています。",
+      "寺町の入口 → 江戸蔵の道具 → 大正蔵の展示 → 開いていれば売店やカフェへ。運転する場合は利き酒を控えます。",
+      "撮影可能な場所から柱と太い梁を同じ画面に収めると、仕込み蔵の空間が伝わります。館内の表示を優先してください。",
+      [
+        "地図に北方風土館と出たら同じ施設ですか？",
+        "寺町4761の旧称が北方風土館です。押切南の飯豊蔵は醸造場の住所です。"
+      ]
+    ],
+    "en": [
+      "Yamatogawa Sake Brewery opens its former brewing buildings to visitors. Museum Yomo was previously called the Hoppo Fudokan.",
+      "Heavy beams in the Edo storehouse reflect a snowy climate. The Taisho storehouse held stored sake and the Showa storehouse once housed brewing, while both now have visitor uses.",
+      "Enter on Teramachi → see the tools in the Edo storehouse → visit the Taisho displays → go to the shop or café if open. Skip the tasting if driving.",
+      "Where photography is permitted, frame posts and beams together to show the interior volume. Follow gallery signs.",
+      [
+        "Is Hoppo Fudokan the same place if it appears on a map?",
+        "Hoppo Fudokan is the former name at 4761 Teramachi. The active Iide brewery in Oshikiri-Minami has a separate address."
+      ]
+    ]
+  },
+  "kita-no-sato": {
+    "ja": [
+      "喜多方市ふるさと振興株式会社が道の駅の施設情報を案内しています。飲食、物産、日帰り入浴の機能が一つの敷地に集まります。",
+      "国道121号から入り、四季彩館、ふるさと亭、蔵の湯を目的に合わせて選べます。入浴と食事で受付時間が異なるため、先に順番を決めると便利です。",
+      "国道121号の案内から駐車場へ → 歩行者の通路で物産館へ → 食事や入浴を予定する場合は各入口の時間を確認。",
+      "駐車車両の動線を避け、歩行側から施設名が入る構図で撮ります。浴場内では撮影しないでください。",
+      [
+        "温泉は道の駅と同じ時間に利用できますか？",
+        "蔵の湯と売店や食堂の営業時間は別々です。休憩のあとに入浴する場合は浴場の受付時間を確認してください。"
+      ]
+    ],
+    "en": [
+      "Kitakata Furusato Shinkō publishes visitor information for this roadside station. Food, local products and a day-use bath share the site.",
+      "From Route 121 you can choose the market hall, restaurant or Kura no Yu bath. Check their different hours before deciding how to sequence your stop.",
+      "Follow the Route 121 signs into the car park → use the pedestrian route to the market → check the restaurant or bath entrance hours if including either.",
+      "Frame the facility name from a pedestrian area outside the car lanes. Leave cameras out of the bathing area.",
+      [
+        "Does the bath keep the same hours as the roadside station?",
+        "Kura no Yu keeps its own hours, separate from the market and dining facilities. Check its last admission if planning a late stop."
+      ]
+    ]
+  },
+  "mitsuya-wakana-storehouse": {
+    "ja": [
+      "若菜家の建物です。見学の案内窓口は喜多方観光物産協会です。集落の道路や屋敷は日常生活に使われています。",
+      "町なかの店蔵に対し、三津谷は集落の住まいのそばにレンガ蔵が残ります。入口のアーチとレンガ面の色を外から観察できます。",
+      "岩月町宮津の三津谷へ → 車を止められる場所を先に確認 → 公道から見学。屋敷の見学は案内がある場合だけ。",
+      "公道側からアーチを正面に撮ると輪郭が分かります。構図のために屋敷へ入ったり生活道路をふさいだりしないでください。",
+      [
+        "若喜商店レンガ蔵とは同じですか？",
+        "三津谷の若菜家は岩月町宮津の農村の蔵です。若喜商店は中心市街地の三丁目にあります。"
+      ]
+    ],
+    "en": [
+      "The storehouse belongs to the Wakana family. The Kitakata Tourism and Products Association is the visitor-information contact. Village roads and residential grounds remain in everyday use.",
+      "Unlike a downtown merchant storehouse, this brick building survives beside a rural family property. Look for the entrance arch and the colour of the bricks.",
+      "Head to Mitsuya in Miyatsu, Iwatsuki → establish where you can stop → view from a public road. Enter residential grounds only if access is arranged.",
+      "Frame the arch from the public side of the street to show its outline. Keep out of private grounds and leave the road clear.",
+      [
+        "Is this the same place as the Wakaki Brick Storehouse?",
+        "The Wakana family property is in rural Mitsuya, Iwatsuki. Wakaki Shoten is in Sanchome in central Kitakata."
+      ]
+    ]
+  },
+  "takasato-folk-collection": {
+    "ja": [
+      "喜多方市の民俗資料室です。塩坪の施設への訪問は高郷総合支所住民課が受け付けます。",
+      "民具の形や大きさから、同じ地域でも作業の種類によって道具が違うことに注目してみましょう。先に案内を聞くと展示を見分けやすくなります。",
+      "電話で入口と時間を決める → 塩坪字川前938へ → 案内された展示を見る → 同じ入口へ戻る。",
+      "撮影許可があれば道具と説明を同じ画面に入れます。通路から離れたり展示物を動かしたりしないでください。",
+      [
+        "上郷の高郷郷土資料館で受付をすればよいですか？",
+        "塩坪字川前938にある別の資料室です。高郷総合支所に、塩坪の民俗資料室を希望すると伝えてください。"
+      ]
+    ],
+    "en": [
+      "This is a Kitakata municipal collection. The Takasato Resident Affairs Division arranges access to the Shiotsubo site.",
+      "Notice how implements vary in shape and size according to the work they were made for. A brief introduction from the staff helps make sense of the display.",
+      "Confirm the entrance and time by phone → go to 938 Kawamae, Shiotsubo → visit the collection as directed → return through the same entrance.",
+      "With permission, try framing an implement with its label. Stay in visitor areas and leave objects as you find them.",
+      [
+        "Should I check in at the museum in Kamigō?",
+        "This collection is at 938 Kawamae in Shiotsubo. Tell the branch office you are asking about the Shiotsubo Folk Collection."
+      ]
+    ]
+  },
+  "ganjoji": {
+    "ja": [
+      "願成寺が参拝や堂内拝観を案内します。1227年創建と伝わる寺で、会津大仏と呼ばれる阿弥陀如来と脇侍像があります。",
+      "中央の阿弥陀如来と両脇の像を一組として見ると、来迎三尊の配置が分かります。境内では花木と堂の位置関係も見どころです。",
+      "上三宮町の願成寺を目印に到着 → 境内の案内で阿弥陀堂へ → 堂内拝観は事前予約に従う。",
+      "堂を撮るなら参道側から人の流れを避けます。仏像や堂内は撮影の可否を寺に確認してください。",
+      [
+        "阿弥陀堂の中も当日に見学できますか？",
+        "広域観光案内では堂内拝観の予約が必要です。仏像を目当てに訪れる場合は寺に先に連絡してください。"
+      ]
+    ],
+    "en": [
+      "Ganjōji arranges visits and access to its Amida Hall. Traditionally founded in 1227, it houses the Amida triad known as the Aizu Great Buddha.",
+      "View the central Amida and both attendants as a group to see the arrangement of the welcoming triad. Outside, look at how flowering trees frame the halls.",
+      "Navigate to Ganjōji in Kamisanmiya → follow the grounds signs towards Amida Hall → enter only in accordance with your reservation and the temple’s guidance.",
+      "Photograph the exterior from the approach without blocking worshippers. Ask the temple before photographing the statues or hall interior.",
+      [
+        "Can I decide on the day to see inside Amida Hall?",
+        "The regional guide lists a reservation for interior visits. Contact the temple beforehand if you want to see the statues."
+      ]
+    ]
+  },
+  "nitchu-line-museum": {
+    "ja": [
+      "喜多方市の記念館で、熱塩加納総合支所住民課が見学を案内します。廃線になった旧日中線の終着駅、熱塩駅の駅舎を保存しています。",
+      "昭和初期の駅舎を利用した展示です。駅舎の正面の造りを見てから、館内の開通運動の資料と屋外の保存車両をつなげて見ると、終着駅の役割が伝わります。",
+      "旧熱塩駅の入口 → 駅舎と館内資料 → 案内のある屋外の保存車両 → 正面へ戻る。桜並木から徒歩でつながるルートではありません。",
+      "駅舎の正面と屋外の車両は別々に構えると特徴を残せます。車両の立入表示に従ってください。",
+      [
+        "駅舎と保存車両のどちらから見るとよいですか？",
+        "駅舎で旧日中線の路線と終着駅の位置を知ってから屋外へ出ると、車両展示とのつながりが分かります。"
+      ]
+    ],
+    "en": [
+      "Kitakata City preserves the former Atsushio railway terminus as a museum. The Atsushio-Kanō Resident Affairs Division provides visitor information.",
+      "The station dates to the early Shōwa period. Compare the facade with the campaign records inside and surviving railway vehicles outside to see how the terminus functioned.",
+      "Enter at former Atsushio Station → visit the station and displays → follow signs to the preserved vehicles → return to the frontage. The downtown cherry walk is a separate stop.",
+      "Photograph the station frontage and the outdoor vehicles separately to show the details of each. Follow access signs around the vehicles.",
+      [
+        "Should I look at the building or the vehicles first?",
+        "Start in the station building for the railway’s route and the role of the terminus, then move outside to the preserved vehicles."
+      ]
+    ]
+  },
+  "shingu-kumano": {
+    "ja": [
+      "新宮熊野神社が社殿の参拝や長床の拝観を案内します。長床は国の重要文化財に指定されている拝殿です。",
+      "茅葺屋根の下に柱列が並ぶ開放的な長床です。正面で全体を見たあと、横から柱の間隔と深い軒の形に注目してください。",
+      "慶徳町新宮の参拝入口 → 長床の正面 → 通行できる脇から柱列と大イチョウを見る → 入口へ戻る。",
+      "正面では屋根を含めて全体を撮り、側面では柱が重なる向きを探します。祭事や参拝の動線を空けましょう。",
+      [
+        "長床と大イチョウはどちらから見ますか？",
+        "初めてなら正面から長床の形を見てから、境内の通行できる場所で大イチョウと屋根を見比べると分かりやすくなります。"
+      ]
+    ],
+    "en": [
+      "Shingū Kumano Shrine provides information on worship and visits to Nagatoko. The worship hall is designated an Important Cultural Property of Japan.",
+      "Rows of columns hold up a thatched roof over an open hall. Take in the front first, then look at the spacing of the posts and the deep eaves from the side.",
+      "Use the shrine entrance in Keitoku Shingū → see the front of Nagatoko → view the columns and large ginkgo from areas open to visitors → return to the entrance.",
+      "Include the full roof from the front, then look for an angle where the columns recede. Keep the routes used for worship and ceremonies clear.",
+      [
+        "Where should I start if I want to see Nagatoko and the ginkgo?",
+        "Look at Nagatoko head-on first, then compare the scale of its roof and the ginkgo from the open grounds."
+      ]
+    ]
+  },
+  "kitakata-kura-no-sato": {
+    "ja": [
+      "喜多方市の蔵の里は喜多方市ふるさと振興株式会社が案内する文化施設です。市内の蔵を移築し、その使われ方を伝えています。",
+      "店蔵や座敷蔵は役割が異なり、開口部や室内のしつらえにも違いが出ます。白い壁だけでなく、入口と空間のつながりを比べてみましょう。",
+      "押切二丁目の受付 → 案内図を見て各蔵へ → 開いている展示を順に見学 → 受付方向へ戻る。",
+      "見学路の角から異なる蔵を一枚に入れると建物の違いが出ます。屋内の撮影は展示ごとの案内を確認してください。",
+      [
+        "蔵を見るときは壁以外に何を比べればよいですか？",
+        "店蔵の入口と座敷蔵の内装に注目しましょう。店と住まいで蔵の形や使い方が異なります。"
+      ]
+    ],
+    "en": [
+      "Kitakata’s Kura no Sato is a municipal cultural site presented by Kitakata Furusato Shinkō. It brings relocated storehouses together to show how they were used.",
+      "Merchant buildings and furnished storehouses served different purposes. Look beyond their white walls and compare the openings and how the spaces connect.",
+      "Start at reception in Oshikiri 2-chome → use the site map to visit the storehouses → see the exhibits that are open → return towards reception.",
+      "From a corner of the path, frame two contrasting buildings together. Check each exhibit’s rules before photographing indoors.",
+      [
+        "What should I compare besides the storehouse walls?",
+        "Compare a merchant storehouse’s entrance with the fittings of a furnished one. Their different forms reflect different uses."
+      ]
+    ]
+  },
+  "nicchu-dam": {
+    "ja": [
+      "福島県の日中ダム管理所がダムを管理し、公園の問い合わせは喜多方市熱塩加納総合支所が受け付けます。",
+      "押切川上流のロックフィルダムです。堤体表面の石と広い裾の形は、平らなコンクリート壁とは違う見どころです。",
+      "地図で管理所と公園の位置を確認 → 開いている公共の観察場所から堤体を見る → 閉鎖中の堤頂や川岸には進まず同じ道で戻る。",
+      "公開された場所から堤体の斜面を斜めに構え、水面が入れば上下の広がりを写せます。放流に備え川へ下りないでください。",
+      [
+        "堤頂が閉まっていても見学できますか？",
+        "管理所が案内する開放区画があれば、そこで堤体を観察してください。閉鎖が広がる場合は日を変え、川側を迂回しないでください。"
+      ]
+    ],
+    "en": [
+      "Fukushima Prefecture manages the dam through the Nicchu Dam Office. Contact the Atsushio-Kanō branch of Kitakata City about the park.",
+      "This rockfill structure sits on the upper Oshikiri River. Look at the stone surface and broad sloping shoulders of the dam.",
+      "Locate the management office and park on the map → view the dam from an open public area → retrace your approach without entering a closed crest road or riverbank.",
+      "Shoot across the slope from a public area and include the water where visible. Stay off the riverbank because releases can raise the water.",
+      [
+        "What if the crest road is closed?",
+        "Use an open public area identified by the management office if available. Reschedule if access is closed and avoid detouring via the river."
+      ]
+    ]
+  }
+}
