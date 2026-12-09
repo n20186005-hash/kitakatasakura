@@ -1,0 +1,1087 @@
+{
+  "numanotaira": {
+    "area": "yamato",
+    "ja": [
+      "花の咲く里山",
+      "福寿草から棚田の桜へ、朝倉の春を二つの高さで見る",
+      "福寿草と桜のどちらを主役にするか先に決めましょう。集落に入る前に山都駅周辺で飲み物を用意し、車は現地で案内された場所に止めます。",
+      "足元の黄色い群落と、斜面に段々と重なる棚田。",
+      "駅からは朝倉字東城までの車を手配。花だけなら現地の案内区間を往復し、桜を見に行く場合も農作業路には入らないでください。",
+      "花と棚田を両方見るならどちらを先に？",
+      "福寿草の見頃に合わせるなら群落から。棚田の桜が目的なら、市が出す桜の情報を基準に日を選びましょう。"
+    ],
+    "en": [
+      "Seasonal mountain hamlet",
+      "From yellow adonis to terrace cherries, see spring at two levels in Asakura",
+      "Choose which bloom to prioritise. Pick up drinking water around Yamato Station, then use signed stopping areas in the hamlet.",
+      "Low carpets of yellow flowers and the steps of hillside rice terraces.",
+      "Arrange a ride from Yamato Station to Higashijō, Asakura. For a short visit, turn back at the end of the signed viewing area. Keep out of farm tracks if you continue towards the cherry trees.",
+      "Which should I see first if I want both flowers and terraces?",
+      "Start with the adonis if you are visiting for its flowering season. If you mainly want the terrace cherries, choose your day using the city’s cherry updates."
+    ],
+    "operations": {
+      "phone": "0241-38-3655",
+      "source": "https://www.fukujusou.info/guide/",
+      "ja": [
+        "福寿草は例年3月下旬～4月中旬。受付の案内は地区の散策ガイドへ。",
+        "地区は福寿草の散策受付で環境保全協力費300円を案内しています。",
+        "ゆきげの小径は一周約40分、坂のあるひだまりの小径は約20分。棚田の小径は桜を見る別コースです。"
+      ],
+      "en": [
+        "Adonis typically flowers from late March to mid-April. Use the district guide for reception details.",
+        "The district lists a ¥300 conservation contribution at the adonis walk reception.",
+        "The Yukige loop takes about 40 minutes. The hillier Hidamari loop takes about 20. The terrace route is a separate cherry walk."
+      ]
+    }
+  },
+  "fukiya-adonis": {
+    "area": "takasato",
+    "ja": [
+      "木道の野生花群落",
+      "落ち葉の間から黄色い福寿草が顔を出す、吹屋の小さな花の道",
+      "板が濡れている日は滑りにくい靴で。花が咲く区画は小さいので、入口側から歩いて一巡し、同じ道で戻れる計画にしましょう。",
+      "地面近くに広がる福寿草と、季節が進んで現れるカタクリ。",
+      "高郷町上郷字高平の現地表示を目印に。車を止める場所と木道の入口を分けて考え、道路上で待たないようにしてください。",
+      "木道から花を近くで見られますか？",
+      "木道の縁から落ち葉の間の花を探せます。顔を近づけるために板を下りず、写真はズームで寄りましょう。"
+    ],
+    "en": [
+      "Wildflower boardwalk",
+      "A small Fukiya trail with yellow adonis growing through fallen leaves",
+      "Wear shoes with grip when the boards are damp. The colony is compact, so make it a short out-and-back from the signed entrance.",
+      "Yellow adonis close to the ground and dogtooth violets later in spring.",
+      "Look for on-site signs in Takahira, Kamigō. Identify a safe place to stop separately from the boardwalk entrance and keep the road clear.",
+      "Can I see the flowers up close from the boards?",
+      "You can look for flowers in the leaf litter from the edge of the boards. Stay on them and use zoom for details."
+    ],
+    "operations": {
+      "phone": "",
+      "source": "https://www.tif.ne.jp/jp/entry/article.html?spot=6724",
+      "ja": [
+        "福寿草は3月下旬～4月上旬が目安。木道は日中に歩きます。",
+        "木道での観察が基本。現地に受付の案内がある日は、入口で手続きを済ませてから進みます。",
+        "約20アールの区画なので、花を見る短い往復に向きます。"
+      ],
+      "en": [
+        "Adonis typically flowers from late March to early April. Visit the boardwalk in daylight.",
+        "Use the boardwalk to see the flowers. Follow any reception instructions posted at the entrance.",
+        "The colony covers about 2,000 square metres and works as a short out-and-back."
+      ]
+    }
+  },
+  "raijin-flower-forest": {
+    "area": "takasato",
+    "ja": [
+      "旧スキー場の花木園",
+      "旧ゲレンデを横に眺め、地域が育てた花木の色を見比べる",
+      "花の種類で見頃が違います。桜だけに日を合わせず、レンギョウの黄色やツツジを見たい時期から計画を立てましょう。",
+      "旧ゲレンデの斜面と、2010年から地域で育ててきた花木。",
+      "梁窪を目的地にし、帰りの車も先に確保。斜面には車で入らず、現地が案内する入口と通路を使ってください。",
+      "花の盛りを逃しても見どころがありますか？",
+      "旧ゲレンデらしい斜面の形と、植えられた木々の配置が見どころです。花の一覧から次に見たい季節も選べます。"
+    ],
+    "en": [
+      "Community-planted former ski slope",
+      "Look across a former ski run to see the colours planted by local residents",
+      "Different shrubs peak at different times. Plan for forsythia or azaleas as well as for cherry blossoms.",
+      "The old ski slope and flowering trees and shrubs planted by the community since 2010.",
+      "Navigate to Yanakubo and arrange your return ride in advance. Use the signed approach and stay off the former run with your vehicle.",
+      "Is it worth a stop outside peak bloom?",
+      "The old ski slope and the pattern of the plantings are visible beyond peak bloom. Use the flower list to choose a different season for a return visit."
+    ],
+    "operations": {
+      "phone": "",
+      "source": "",
+      "ja": [
+        "市は4月中旬～10月下旬を花木の見頃の目安としています。",
+        "公開通路から花木を観察します。地元行事に参加する場合は、その開催案内の条件に従います。",
+        "旧ゲレンデを横から見通す場所を一つ選び、花と斜面を一緒に眺めます。"
+      ],
+      "en": [
+        "The city’s broad flower-viewing season is mid-April to late October.",
+        "View the flowers from public paths. For organised events, use that event’s own visitor terms.",
+        "Choose a point with a side-on view of the old ski run to see how the planting fits the slope."
+      ]
+    }
+  },
+  "gotenba-park": {
+    "area": "city",
+    "ja": [
+      "市立公園",
+      "春の桜を見上げ、初夏は足元の花しょうぶを眺める塩川の公園",
+      "塩川駅からなら帰りの時刻を先に確認。桜の枝が重なる通路と、低い花壇を見下ろす通路では楽しみ方が変わります。",
+      "会津藩の鷹狩りの来歴と、桜・花しょうぶの二つの季節。",
+      "JR塩川駅から御殿場四丁目17へ。喜多方駅を起点にする場合は、列車で塩川に移るか車で公園を目的地にしましょう。",
+      "桜の季節と花しょうぶの季節では回り方が違いますか？",
+      "春は木の下から枝を見上げ、初夏は花壇の角から列を見渡しましょう。どちらも通路から楽しめます。"
+    ],
+    "en": [
+      "Municipal park",
+      "Look up at spring cherries and down into early-summer iris beds in Shiokawa",
+      "Check the train back if walking from Shiokawa Station. The paths offer one view beneath the canopy and another across the low flower beds.",
+      "A former falconry ground with distinct cherry and iris seasons.",
+      "From JR Shiokawa Station head to 4-17 Gotenba. From Kitakata Station, take the train to Shiokawa or use the park as your driving destination.",
+      "Should I take a different route during iris season?",
+      "In spring, choose a path beneath the cherry branches. In early summer, stop at the corner of an iris bed to look along the rows. Stay on the park paths in either season."
+    ],
+    "operations": {
+      "phone": "",
+      "source": "",
+      "ja": [
+        "春は4月中旬～下旬、花しょうぶは6月上旬～下旬が目安です。",
+        "園路を歩いて花を観賞します。催しに参加する場合は個別の開催案内で料金や受付を確認できます。",
+        "春は桜の枝、初夏は花壇を見て、塩川駅に戻る時間を残してください。"
+      ],
+      "en": [
+        "Cherries typically bloom in mid-to-late April and irises in early-to-late June.",
+        "The park paths are for flower viewing. Use each event’s own listing for its registration or fees.",
+        "Look up into the cherry branches or across the iris beds and leave time to walk back to Shiokawa Station."
+      ]
+    }
+  },
+  "nadeki-katakuri": {
+    "area": "yamato",
+    "ja": [
+      "山林のカタクリ群落",
+      "一ノ木の林で、斜面の木々の間に咲くカタクリを探す",
+      "山歩き用の靴と飲み物を用意します。集落で道が分かれても花の斜面を近道にせず、通行できる案内がある所だけ進んでください。",
+      "花弁が反り返るカタクリと、斜面に点在する株のまとまり。",
+      "一ノ木の集落から約3km先が目安。大尺方面への最終区間と帰りの足を先に計画し、山道の状態に合わせて引き返してください。",
+      "林の中で花を見つけるコツは？",
+      "広い斜面を一度に探すより、木の根元に目線を落とし、反り返った淡紫色の花弁を探すと見分けやすくなります。"
+    ],
+    "en": [
+      "Woodland wildflower colony",
+      "Look between the trees for dogtooth violets on an Ichinoki hillside",
+      "Bring trail shoes and water. Where the approach forks, use signed routes and keep off the flower slope.",
+      "Reflexed petals and patches of flowers scattered among the trees.",
+      "The colony is about 3 km beyond the Ichinoki settlement. Plan the last stretch towards Ōshaku and a return ride, and turn back if footing deteriorates.",
+      "How do I spot the flowers among the trees?",
+      "Scan the ground around tree bases for pale purple petals that curve back, rather than trying to see the whole slope at once."
+    ],
+    "operations": {
+      "phone": "",
+      "source": "",
+      "ja": [
+        "カタクリは4月下旬～5月上旬が目安です。",
+        "山林の散策です。往復の移動手段を先に手配し、案内のある通行区間から観察します。",
+        "集落からの移動と、現地での往復に分けて時間を取ります。"
+      ],
+      "en": [
+        "Dogtooth violets typically flower from late April to early May.",
+        "This is woodland viewing. Arrange the return journey and observe from routes signed for public use.",
+        "Budget time for the final transfer from the village and the out-and-back walk separately."
+      ]
+    }
+  },
+  "toya-mountain": {
+    "area": "takasato",
+    "ja": [
+      "低山と春の登山道",
+      "峯の登山口から、まず山麓の花を見て折返しを決める",
+      "花だけなら山頂までの時間を組み込まなくて大丈夫です。濡れた下りに備え、登りより余裕を残して足元を見ながら戻ります。",
+      "標高580.6mの山と、山麓の登山道にまとまって咲くカタクリ。",
+      "高郷町峯の登山口を指定。公共交通で近くまで来る場合は、駅から登山口と下山後の迎車を一緒に手配してください。",
+      "花だけの散策で荷物は何を持ちますか？",
+      "水と滑りにくい靴を用意し、山麓を往復する計画にします。雨で足元が悪い日は、距離を伸ばさず引き返しましょう。"
+    ],
+    "en": [
+      "Low mountain and spring hiking trail",
+      "Start in Mine and decide how far to walk after seeing the flowers near the base",
+      "Allow extra time for a wet descent. If you are only here for the flowers, turn around before the summit climb.",
+      "A 580.6-metre hill with a colony of dogtooth violets beside its lower trail.",
+      "Navigate to the Mine trailhead. If arriving nearby by train, arrange both the transfer to the trail and the pickup after the walk.",
+      "What should I carry for a flower-only visit?",
+      "Bring water and shoes with grip and keep the route to an out-and-back near the base. Shorten the walk if rain has made the ground slick."
+    ],
+    "operations": {
+      "phone": "",
+      "source": "",
+      "ja": [
+        "カタクリは4月中旬～5月上旬が目安。明るいうちに下山します。",
+        "登山口からの山歩きです。予算は登山口までの往復の交通と飲み物を先に見込みます。",
+        "花だけなら山麓で折返し、山頂は天候と体力に余裕のある日に。"
+      ],
+      "en": [
+        "The flowers usually appear from mid-April to early May. Return before dark.",
+        "This is a trail visit. Budget first for transport to and from the trailhead and water.",
+        "Turn around at the flowers for a short outing. Continue to the summit only when conditions and energy allow."
+      ]
+    }
+  },
+  "sannokura-highland": {
+    "area": "atsushio",
+    "ja": [
+      "高原の季節花畑",
+      "花畑の向こうに会津盆地が開く、三ノ倉スキー場の斜面",
+      "公開期間の駐車誘導に従い、花畑の案内通路へ。眺望が目的なら畑だけを見下ろすのではなく、盆地が見える側に立ってみましょう。",
+      "標高約650mの斜面に広がる菜の花やヒマワリと、畑越しの会津盆地。",
+      "熱塩加納町相田から山小屋くらら・三ノ倉スキー場方面へ。花期は車の誘導があり、同じ駐車場に戻れる道を選びます。",
+      "高原ではどこで上着を用意すればいいですか？",
+      "斜面の通路は風を受ける場所です。車を降りる前に上着を持ち、圃場の指定ルートを歩きましょう。"
+    ],
+    "en": [
+      "Seasonal highland flower fields",
+      "Look across a former ski slope of flowers to the Aizu Basin",
+      "Follow the seasonal parking signs and walk the marked paths. For the basin view, choose a field edge where the horizon opens beyond the flowers.",
+      "Spring rapeseed or summer sunflowers on a slope at roughly 650 metres.",
+      "Approach Kurara lodge and Sannokura Ski Area from Aita, Atsushio-Kanō. Follow parking marshals in flower season and retrace to the car park you used.",
+      "Should I take a jacket onto the highland?",
+      "Take a layer from the car before setting off. The paths on the slope can be exposed to wind."
+    ],
+    "operations": {
+      "phone": "0241-36-2114",
+      "source": "https://www.fukushima-dc-cp.jp/spot/%E4%B8%89%E3%83%8E%E5%80%89%E9%AB%98%E5%8E%9F/",
+      "ja": [
+        "菜の花は5月中旬～下旬、ヒマワリは8月上旬～9月上旬が目安。公開日程を季節ごとに見てから出発します。",
+        "県の観光案内では花畑整備の駐車協力金は車1台300円。案内された駐車区画を使います。",
+        "斜面の花畑と盆地の見晴らしを同じ散策で。花の季節を分けて楽しめます。"
+      ],
+      "en": [
+        "Rapeseed typically flowers in mid-to-late May and sunflowers from early August to early September. Use the opening dates for the season you want.",
+        "Fukushima’s tourism guide lists a ¥300 contribution per parked car for maintaining the flower fields. Use the signed parking areas.",
+        "Combine the sloping fields and basin outlook in one walk. Rapeseed and sunflower visits fall in separate seasons."
+      ]
+    }
+  },
+  "oguni-marsh": {
+    "area": "urabandai",
+    "ja": [
+      "火山湖の高層湿原",
+      "北塩原の登山口から、木道が渡る湖畔の湿原へ",
+      "山道の往復を先に見積もり、水と行動食を持ちます。ニッコウキスゲの時期は花を眺める人が増えるため、木道で立ち止まる場所を選びましょう。",
+      "火山湖の縁の湿原、木道、初夏のニッコウキスゲ。",
+      "2027年度の萩平駐車場とシャトルは使わず、北塩原村の雄子沢口へ。せせらぎ探勝路から湿原までは市の案内で片道約1時間です。",
+      "湿原に着いてから休む時間はどう考えますか？",
+      "片道約1時間の登山に、木道での観察時間と下山の余裕を足します。狭い木道では通行する人を優先してください。"
+    ],
+    "en": [
+      "Volcanic lake and highland marsh",
+      "Hike from Kitashiobara to the lake and its wetland boardwalk",
+      "Allow time in both directions and carry water and a snack. In daylily season, stop only where other people can still pass on the boards.",
+      "A volcanic lake edge, raised boardwalk and early-summer daylilies.",
+      "For fiscal 2027, plan around the Hagidaira car park and shuttle closure. Use the Oshizawaguchi trailhead in Kitashiobara and allow about an hour each way on the Seseragi Trail.",
+      "How much time should I allow once I reach the marsh?",
+      "Add boardwalk viewing and a margin for descent to the roughly one-hour hike each way. Keep the narrow sections clear."
+    ],
+    "operations": {
+      "phone": "",
+      "source": "https://www.urabandai-inf.com/?page_id=24986",
+      "ja": [
+        "ニッコウキスゲは6月下旬～7月上旬が目安。2027年度は北塩原村側の登山口から日中に往復します。",
+        "萩平からのシャトルは2027年度の行程に入れず、北塩原村側の登山口への往復交通を手配します。",
+        "登山道は片道約1時間。湿原の木道を歩く時間は別に取ります。"
+      ],
+      "en": [
+        "Daylilies generally peak from late June to early July. In fiscal 2027, hike out and back in daylight from the Kitashiobara side.",
+        "Leave the Hagidaira shuttle out of your fiscal 2027 itinerary. Arrange transport to and from the Kitashiobara trailhead.",
+        "Allow about an hour each way on the hiking trail plus time on the marsh boardwalk."
+      ]
+    }
+  },
+  "komagata-buckwheat": {
+    "area": "city",
+    "ja": [
+      "そばの栽培景観",
+      "そばの白い花と会津盆地を一つの視界に入れる駒形の畑",
+      "晴れて遠くまで見通せる時間を選びます。花の列を背景に撮る場合も、畑に入らず公道側で立てる場所から構えましょう。",
+      "雄国山麓のそば畑と、空気の澄んだ日の飯豊連峰。",
+      "塩川町五合・常世を目印にし、農作業車が通れるよう道を空けます。安全に止められる場所がなければ車を降りずに移動してください。",
+      "車を止めて撮影してもよいですか？",
+      "合法に停車でき、車や農機の通行を妨げない場所だけ使います。路肩が狭い所では撮らずに次の地点へ進みましょう。"
+    ],
+    "en": [
+      "Working buckwheat fields",
+      "See white buckwheat flowers and the Aizu Basin together in Komagata",
+      "Choose a time with good visibility. Frame the field from a safe public roadside spot, keeping clear of planted land.",
+      "Buckwheat below Mount Oguni, with the Iide Range beyond it on clear days.",
+      "Use Gogō and Tokoyo in Shiokawa as orientation points. Leave space for farm vehicles and continue without stopping if the road has no safe pull-off.",
+      "Can I stop the car for a photograph?",
+      "Use only a legal stop that keeps the road clear for vehicles and farm equipment. Find another spot if the verge is narrow."
+    ],
+    "operations": {
+      "phone": "",
+      "source": "",
+      "ja": [
+        "夏そばは6月中旬～下旬、秋そばは9月上旬～下旬が目安。",
+        "耕作地には入らず、公道上の安全な位置から観賞します。",
+        "好天の日に、花の手前から盆地と飯豊連峰を見通す短い立ち寄り向き。"
+      ],
+      "en": [
+        "Summer buckwheat usually flowers in mid-to-late June and the autumn crop in early-to-late September.",
+        "View from a safe public roadside spot and stay out of the crop.",
+        "A short clear-weather stop to look from the flowers across the basin towards the Iide Range."
+      ]
+    }
+  },
+  "miyako-buckwheat": {
+    "area": "yamato",
+    "ja": [
+      "山あいのそば栽培集落",
+      "谷の稜線を背景に、宮古の白いそば畑を眺める",
+      "集落で先に送迎の場所を決めておくと、花を見たあとに迷わず戻れます。花と食事を組み合わせるなら食事先の営業日も先に確認します。",
+      "山に囲まれた耕地と、夏に播種したそばが咲く白い花。",
+      "山都町蓬莱の宮古地区へ。公共交通を使う場合は山都から先の移動を手配し、帰りの乗車場所を運転者と決めてください。",
+      "駒形と宮古のどちらを先に選ぶとよいですか？",
+      "塩川から開けた盆地を見たいなら駒形、山に囲まれた畑を見たいなら宮古。開花情報と移動経路で選びましょう。"
+    ],
+    "en": [
+      "Mountain buckwheat-growing hamlet",
+      "Frame Miyako’s white buckwheat fields against the valley ridge",
+      "Agree on a pickup point before walking. If you want to include a soba lunch, check the restaurant’s opening days separately from the field’s bloom.",
+      "Fields enclosed by mountain slopes and white flowers from summer-sown buckwheat.",
+      "Head to the Miyako district of Hōrai, Yamato. Arrange onward transport from Yamato and agree on where the driver will collect you.",
+      "How should I choose between Komagata and Miyako?",
+      "Choose Komagata for an open view towards the basin or Miyako for fields against close mountain slopes. Let bloom dates and your route decide."
+    ],
+    "operations": {
+      "phone": "",
+      "source": "",
+      "ja": [
+        "8月下旬～9月中旬の花期が目安。山あいの公道から日中に観察します。",
+        "公道から花を眺めます。そばを食べる場合は飲食店の営業日とメニューを別に確認します。",
+        "谷を見渡せる場所で短く止まり、食事を組み合わせるなら移動時間を別に取ります。"
+      ],
+      "en": [
+        "Bloom usually falls from late August to mid-September. View from public roads in daylight.",
+        "View the flowers from the public road. Check the restaurant’s hours and menu separately if you also want a soba meal.",
+        "Stop briefly at a safe viewpoint over the valley. Set time aside for the transfer to a meal."
+      ]
+    }
+  },
+  "ichinoto-railway-bridge": {
+    "area": "yamato",
+    "ja": [
+      "現役の鉄道橋",
+      "石積みの橋脚と中央の鉄骨トラスを、川沿いから見比べる",
+      "列車が来なくても橋の構造は観察できます。川沿いで公道の幅がある所を選び、列車を待つ場合も線路には入らないでください。",
+      "約445mの橋と、切石の橋脚に載る桁とトラス。",
+      "JR山都駅から公道で一ノ戸川へ。夕方の見学では駅へ戻る時間を確保し、道の中央に三脚を置かないでください。",
+      "列車を撮るにはどこに入れますか？",
+      "川沿いの公道で通行の邪魔にならない位置から。橋上、線路、鉄道用地には立ち入らないでください。"
+    ],
+    "en": [
+      "Active railway bridge",
+      "Compare masonry piers with the central steel truss from beside the river",
+      "The bridge is worth seeing between trains. Choose a public viewpoint with room for other people and stay off railway property.",
+      "A crossing of nearly 445 metres with steel spans supported by cut-stone piers.",
+      "Take public roads from JR Yamato Station towards the river. Leave time to return before dark and keep tripods out of the carriageway.",
+      "Where can I stand to photograph a train?",
+      "Use a safe spot on a public road beside the river. Keep off the bridge, tracks and railway property."
+    ],
+    "operations": {
+      "phone": "0241-38-3831",
+      "source": "",
+      "ja": [
+        "公道からの外観は日中の見学向き。ライトアップは実施日が決まった催しです。",
+        "橋上に入らず、公道から観察します。乗車やイベントは見学とは別の行程です。",
+        "橋の構造を見る短い散策と、運転日の列車を待つ行程を分けてください。"
+      ],
+      "en": [
+        "The bridge exterior is best viewed in daylight. Illuminations take place on announced dates.",
+        "Observe from public ground and stay off the bridge. Train travel or events are separate parts of a visit.",
+        "Plan a short structure-viewing walk separately from waiting for a scheduled train."
+      ]
+    }
+  },
+  "uwazeki-terraces": {
+    "area": "yamato",
+    "ja": [
+      "灌漑水路と棚田",
+      "斜面を横切る本木上堰と、水を受ける棚田の段を眺める",
+      "農作業の時間帯は車や人が通る道を優先してください。棚田の高低差が見える公道上の位置を探し、あぜに上がらず観察します。",
+      "江戸時代中期に築かれたと伝わる水路と、斜面の田の重なり。",
+      "本木・早稲谷の石上峠地区へ。道路幅が狭ければ車を降りず、現地が案内する停車場所を先に探しましょう。",
+      "水路と田の関係はどこから分かりますか？",
+      "斜面を広く見渡せる場所で、田の縁が横に重なる部分に注目します。水路自体を探しに農地へ入る必要はありません。"
+    ],
+    "en": [
+      "Irrigation canal and rice terraces",
+      "Look across the terraces to see how the Motoki Uwazeki canal serves the hillside",
+      "Leave room for farm traffic. Observe the changes in level from public roads and keep off paddy banks.",
+      "A canal traditionally dated to the middle Edo period and rows of working terraces.",
+      "Navigate to the Ishigami Pass area in Motoki and Wasedani. Look for a place indicated for stopping and stay in the car if the road is too narrow.",
+      "How can I read the relationship between the canal and the fields?",
+      "From a public spot with a broad view, look at the paddy edges running across the slope. There is no need to follow the watercourse onto farm property."
+    ],
+    "operations": {
+      "phone": "0241-38-3835",
+      "source": "",
+      "ja": [
+        "田の作業や水の張り方は季節ごとに変わります。日中に公道から観察します。",
+        "公道から外観を眺めます。保全活動に参加する場合は主催団体の募集案内を使ってください。",
+        "見晴らしが安全に取れる所で立ち寄り、農道に入り込まずに戻ります。"
+      ],
+      "en": [
+        "Farming and water levels change with the season. View from public roads in daylight.",
+        "Look from public ground. If joining a conservation activity, use the organiser’s event listing.",
+        "Choose a short stop with a safe view and return without entering farm tracks."
+      ]
+    }
+  },
+  "otaki-waterfall": {
+    "area": "kawairi",
+    "ja": [
+      "山道で訪れる三段滝",
+      "ブナ林の道を進み、三段に分かれる飯豊大滝を見に行く",
+      "片道約2kmでも沢の状態で行程が変わります。雨天や増水時は出発せず、濡れた岩を越えて展望点を探さないでください。",
+      "約60mの三段瀑と、御沢から続くブナ林。",
+      "目的地は滝のピンではなく御沢登山口。そこから遊歩道を歩いて往復します。車の迎えは登山口で手配してください。",
+      "スニーカーで雨上がりの沢も渡れますか？",
+      "濡れた岩や増水した沢は避けます。軽登山用の靴でも水量が多い日は渡らずに引き返してください。"
+    ],
+    "en": [
+      "Three-tier waterfall reached by trail",
+      "Walk through beech woodland to see the three tiers of Iide Ōtaki",
+      "The route is about 2 km each way, but stream conditions affect the walk. Skip the trip in rain or high water and keep off wet rocks.",
+      "A roughly 60-metre waterfall beyond the beech woods at Misawa.",
+      "Drive to Misawa trailhead rather than the waterfall pin. Make the rest of the trip on foot and meet your driver at the trailhead.",
+      "Are trainers enough for a stream crossing after rain?",
+      "Avoid slick rock and rising water. Even with hiking boots, turn back when the stream is high."
+    ],
+    "operations": {
+      "phone": "0241-38-3831",
+      "source": "https://www.city.kitakata.fukushima.jp/soshiki/sangyo-y/36163.html",
+      "ja": [
+        "2026年11月24日から御沢野営場への道路は積雪で閉鎖。再開は市の道路情報で確認してください。",
+        "滝を見る山道と、野営場の利用は別です。日帰りでは登山口までの交通と軽登山装備を準備します。",
+        "御沢から滝まで約2km。沢と足元の状態に合わせて往復に余裕を取ります。"
+      ],
+      "en": [
+        "The approach road to Misawa Campground has been closed for snow since November 24, 2026. Check the city’s road notice for reopening.",
+        "The walk to the waterfall is separate from campground use. Plan transport and light hiking equipment for a day trip.",
+        "The trail is about 2 km each way from Misawa. Allow extra time for stream and footing conditions."
+      ]
+    }
+  },
+  "otazuki-district": {
+    "area": "city",
+    "ja": [
+      "伝統的建造物群保存地区",
+      "店蔵の正面から裏の区画まで、小田付の町割を公道でたどる",
+      "最初に市の地区図を開きましょう。店蔵と主屋の違いを眺め、建物の中に入りたい場合は公開中の施設を選びます。",
+      "1582年の町割と、商い・醸造を支えた蔵や水路。",
+      "喜多方駅側から中心市街地へ。車は観光駐車場に置いて公道を歩き、個別施設はそれぞれの入口を確認してください。",
+      "店舗の定休日に何を見られますか？",
+      "通りから軒先、間口、蔵の配置を観察できます。営業中の店が少ない日は地区図を使う外観散策にしましょう。"
+    ],
+    "en": [
+      "Historic building preservation district",
+      "Follow Otazuki’s old street plan past shop-front storehouses and rear plots",
+      "Open the city’s district map first. Compare shop-front kura with main houses and enter only places that are open to visitors.",
+      "The 1582 street layout and the warehouses, shopfronts and waterways used by merchants and brewers.",
+      "Head into central Kitakata from the station. If driving, park in a visitor lot and walk the public streets, using separate entrances for individual venues.",
+      "What can I see when shops are closed?",
+      "Eaves, frontages and the arrangement of storehouses can be seen from the street. Use the district map for an exterior walk."
+    ],
+    "operations": {
+      "phone": "",
+      "source": "",
+      "ja": [
+        "公道から町並みを見るなら日中に。個別の店や蔵は公開日に回ります。",
+        "公道の町並み散策に共通券は不要。公開施設や駐車場はそれぞれの案内に従います。",
+        "地区図を片手に、醸造蔵の並ぶ通りと水路・宅地のつながりをたどります。"
+      ],
+      "en": [
+        "Walk the streets in daylight and plan visits inside around individual openings.",
+        "No common ticket is needed for the public streets. Parking and public venues set their own fees.",
+        "Use the district map to trace the relationship between its brewing street, waterways and plots."
+      ]
+    }
+  },
+  "kitakata-art-museum": {
+    "area": "city",
+    "ja": [
+      "市立美術館",
+      "煉瓦の外観を眺めたら、二つの展示室を順に見る",
+      "展示替えで出掛け直しにならないよう、展覧会の日程から訪問日を決めましょう。18時閉館ですが展示室の入場は17時30分までです。",
+      "蔵の町になじむ煉瓦の外観と、二つの企画展示室。",
+      "押切二丁目2の美術館と、同じ地区の蔵の里は別入口です。優先駐車区画は美術館南東側の来客用トイレ近くです。",
+      "車椅子での見学には何を頼めますか？",
+      "受付で貸出用の車椅子を申し出られます。車椅子対応トイレと優先駐車区画は館の施設案内で確認できます。"
+    ],
+    "en": [
+      "Municipal art museum",
+      "Take in the brick exterior, then visit both exhibition rooms",
+      "Check the exhibition dates when choosing a day. The building closes at 18:00 and last gallery entry is 17:30.",
+      "A brick exterior that fits Kitakata’s storehouse streetscape and two galleries for exhibitions.",
+      "Use the entrance at 2-2 Oshikiri. Kura no Sato has a separate entrance. The museum’s priority space is near the southeast visitor toilets.",
+      "What can I arrange for a wheelchair visit?",
+      "Ask at reception about a loan wheelchair. The museum’s facility guide locates the accessible toilet and priority parking space."
+    ],
+    "operations": {
+      "phone": "0241-23-0404",
+      "source": "https://www.kcmofa.com/information/",
+      "ja": [
+        "10:00～18:00、展示室は17:30まで。水曜（祝日なら翌日）と12月29日～1月3日休館。展示替えも日程で確認できます。",
+        "一般300円、高校生以下100円、65～74歳150円。未就学児と75歳以上は無料。特別展は展覧会ごとの料金を参照。",
+        "二つの展示室を一巡し、蔵の里も見るなら当日券を取っておきましょう。"
+      ],
+      "en": [
+        "10:00–18:00, last gallery entry 17:30. Closed Wednesdays (next day if a holiday) and December 29–January 3. Check the exhibition calendar for installation closures.",
+        "Regular admission: ¥300 general, ¥100 through high school, ¥150 ages 65–74, free for preschoolers and ages 75 and over. Special exhibitions can have separate prices.",
+        "Visit both galleries and keep your same-day ticket if continuing to Kura no Sato."
+      ]
+    }
+  },
+  "kitakata-folklore-museum": {
+    "area": "city",
+    "ja": [
+      "図書館内の民俗展示室",
+      "市立図書館の3階で、暮らしの道具と出土した土器を見比べる",
+      "入館したら図書館の表示で3階へ。週末は16時閉館なので、展示に時間を取りたい場合は先に民俗館を回りましょう。",
+      "民具の用途と、遺跡から出た土器の形や使い跡。",
+      "柳原7503-1、市立図書館が入口です。車でも徒歩でも、独立した博物館の建物を探す必要はありません。",
+      "土曜日は平日と同じ時刻まで開いていますか？",
+      "土日は16時まで、平日開館日は17時までです。月曜日と国民の祝日は休館です。"
+    ],
+    "en": [
+      "Folk collection inside the city library",
+      "On the library’s third floor, compare everyday implements with excavated earthenware",
+      "Follow the library signs upstairs. Weekend closing is 16:00, so visit the collection first if you also plan to use the library.",
+      "Tools used in daily life and earthenware excavated from local sites.",
+      "Use the city library entrance at 7503-1 Yanagihara by car or on foot. There is no separate museum building to find.",
+      "Does it stay open as late on Saturday as on weekdays?",
+      "It closes at 16:00 on weekends and at 17:00 on open weekdays. It closes on Mondays and national holidays."
+    ],
+    "operations": {
+      "phone": "0241-24-5323",
+      "source": "",
+      "ja": [
+        "9:30～17:00、土日は16:00まで。月曜、国民の祝日、12月28日～1月4日は休館。",
+        "入館無料。",
+        "民具と考古資料を一つずつ選び、用途や時代の違いを比べて回れます。"
+      ],
+      "en": [
+        "09:30–17:00, until 16:00 on Saturdays and Sundays. Closed Mondays, national holidays and December 28–January 4.",
+        "Free admission.",
+        "Pick an object from daily life and an archaeological find, then compare their use and period."
+      ]
+    }
+  },
+  "yamato-folklore-museum": {
+    "area": "yamato",
+    "ja": [
+      "予約で見学する民俗資料館",
+      "山都の暮らしで使われた道具を、用途の違いから読む",
+      "電話で訪問の約束をしてから移動します。展示では日用品と年中行事の道具を一つずつ選び、違いを比べると記憶に残ります。",
+      "山都の生活や年中行事を伝える資料。",
+      "山都町上ノ原道西907-1を指定し、駅からの最終区間を手配。沢田のそば資料館に寄る場合は別の目的地として設定します。",
+      "日曜に山都へ行く場合も入れますか？",
+      "日曜は休館です。民俗館に行くなら平日の訪問を調整し、事前に支所へ電話してください。"
+    ],
+    "en": [
+      "Folk museum by advance arrangement",
+      "Read Yamato’s daily life through the tools people used",
+      "Arrange access by phone before travelling. Choose one household object and one from an annual custom to compare how they were used.",
+      "Material from Yamato’s everyday life and yearly customs.",
+      "Use 907-1 Kaminohara Michinishi and arrange the final leg from Yamato Station. The soba museum in Sawada is another destination.",
+      "Can I include the folk museum on a Sunday trip?",
+      "It closes on Sundays. Arrange an open weekday visit by calling the branch office first."
+    ],
+    "operations": {
+      "phone": "0241-38-3865",
+      "source": "",
+      "ja": [
+        "事前連絡制で9:00～16:00。土日祝日、12月28日～1月4日は休館。",
+        "入館無料。見学の日時を先に支所へ連絡します。",
+        "予約の時刻を軸に、山都駅周辺やそば資料館を別の立ち寄り先として組み合わせます。"
+      ],
+      "en": [
+        "09:00–16:00 by advance arrangement. Closed weekends, national holidays and December 28–January 4.",
+        "Free admission. Arrange a date and time with the branch office.",
+        "Build the outing around your appointment, then add Yamato Station or the soba museum as a separate stop."
+      ]
+    }
+  },
+  "iide-mountain-museum": {
+    "area": "kawairi",
+    "ja": [
+      "一ノ木の山の資料館",
+      "飯豊山を見に行く前に、一ノ木と山のつながりを知る",
+      "一ノ木に向かう前に住民課へ電話します。展示見学と登山では必要な時間が違うので、一日の予定を別々に組み立てましょう。",
+      "一ノ木の小さな資料館と、山の暮らしにつながる道具や説明。",
+      "一ノ木の中小屋乙4660-2へ。御沢登山口に行く場合は、別の入口としてその日の道と帰路を確認します。",
+      "5月の平日にふらっと立ち寄れますか？",
+      "市の開館案内では5月の平日は休館です。開館期間中でも、まず住民課に連絡して訪問の日時を決めてください。"
+    ],
+    "en": [
+      "Mountain museum in Ichinoki",
+      "Learn how Ichinoki relates to Mount Iide before heading towards the mountain",
+      "Call the Resident Affairs Division before travelling. Plan the museum visit and any hike separately so you have enough time for each.",
+      "A small Ichinoki collection with objects and labels connected to life around the mountains.",
+      "Navigate to 4660-2 Nakagoya-otsu. Misawa trailhead is a separate stop, with its own approach and return plan.",
+      "Can I drop by on a weekday in May?",
+      "The city lists weekday closures in May. Arrange the date with the branch office even during the opening season."
+    ],
+    "operations": {
+      "phone": "0241-38-3865",
+      "source": "",
+      "ja": [
+        "事前連絡制で9:00～17:00。11月～翌4月末は休館。5・6・9・10月は平日も休館。",
+        "入館無料。開館日の見学は住民課へ先に連絡します。",
+        "山都から一ノ木への移動を含めて組み、登山は別行程とします。"
+      ],
+      "en": [
+        "09:00–17:00 by advance arrangement. Closed November through April and on weekdays in May, June, September and October.",
+        "Free admission. Contact the Resident Affairs Division before visiting.",
+        "Allow for the transfer from Yamato to Ichinoki and plan any mountain walk separately."
+      ]
+    }
+  },
+  "takasato-local-history": {
+    "area": "takasato",
+    "ja": [
+      "高郷の郷土資料館",
+      "仕事の道具と暮らしの道具を比べる、上郷の展示",
+      "先に電話して入口を尋ねておきましょう。展示は道具の名前だけでなく、どんな作業に使ったかを読んで歩くと理解しやすくなります。",
+      "高郷の暮らしと仕事に関わる資料。",
+      "上郷字天神後戊417、高郷公民館と同住所へ。塩坪の民俗資料室、西羽賀の化石施設へは別々に移動します。",
+      "自動車の目的地は高郷公民館で合っていますか？",
+      "公民館と資料館は同住所です。見学を申し込む際に資料館の入口を聞いて、その案内に従ってください。"
+    ],
+    "en": [
+      "Takasato local history museum",
+      "Compare work and household implements in the Kamigō collection",
+      "Ask about the entrance when you call. Reading how an object was used, as well as its name, makes the displays easier to follow.",
+      "Material from domestic life and work in Takasato.",
+      "Go to 417 Tenjin’ushiro-bo in Kamigō, the same address as the community centre. Shiotsubo’s collection and the fossil museum in Nishihaga involve separate journeys.",
+      "Can I navigate to the Takasato community centre?",
+      "The museum and community centre share an address. Ask which door to use when arranging your visit."
+    ],
+    "operations": {
+      "phone": "0241-44-2112",
+      "source": "",
+      "ja": [
+        "事前連絡制で9:00～16:30。土日祝日、12月28日～1月4日は休館。",
+        "入館無料。上郷の資料館への訪問と伝えて予約します。",
+        "高郷公民館と同じ住所で、案内された入口から見学します。"
+      ],
+      "en": [
+        "09:00–16:30 by advance arrangement. Closed weekends, national holidays and December 28–January 4.",
+        "Free admission. Tell the branch office you want the Kamigō museum when arranging a visit.",
+        "It shares an address with the community centre. Use the entrance given by staff."
+      ]
+    }
+  },
+  "iide-soba-centre": {
+    "area": "yamato",
+    "ja": [
+      "そばの資料館と食事処",
+      "資料館で山都そばを知って、伝承館で地元のそば粉を味わう",
+      "食事だけなら伝承館、地域史も見たいなら資料館から。そば打ちを入れる日は予約を先に取り、見学と食事の順番を決めておきます。",
+      "山都の歴史と飯豊信仰の資料、伝承館の手打ちそば。",
+      "JR山都駅から沢田のセンターまで市の案内で車約2分。目的に合わせて資料館か伝承館へ向かいます。",
+      "食事をしてから資料館に移れますか？",
+      "同じセンター内で移動できます。資料館の受付は16時までのため、遅い食事なら先に展示へ行きましょう。"
+    ],
+    "en": [
+      "Soba museum and heritage dining centre",
+      "Learn about Yamato soba, then try local buckwheat noodles in the dining hall",
+      "Choose the dining hall for a meal or start with the museum for local history. Reserve before making workshops part of the day.",
+      "Exhibits about Yamato and Mount Iide belief, plus handmade noodles in the separate dining hall.",
+      "The city gives about two minutes by car from JR Yamato Station to the centre in Sawada. Follow the signs to the museum or dining hall.",
+      "Can I eat before seeing the exhibition?",
+      "You can visit both within the centre. The museum desk closes at 16:00, so see the collection first if dining late."
+    ],
+    "operations": {
+      "phone": "0241-38-3000",
+      "source": "https://www.sobanosato.jp/museum/",
+      "ja": [
+        "資料館受付9:00～16:00、月曜休（祝日の場合は火曜）。伝承館の食事と体験は各営業案内を参照。",
+        "資料館は高校生以上200円、中学生以下100円。食事と事前予約のそば打ちは別料金。",
+        "資料館の受付終了と昼食の時間を見て、伝承館と組み合わせて回ります。"
+      ],
+      "en": [
+        "Museum reception is open 09:00–16:00. Closed Mondays, or Tuesday when Monday is a holiday. Check the dining hall’s own hours for meals and activities.",
+        "Museum admission is ¥200 from high school age and ¥100 for middle school age and younger. Meals and booked workshops are priced separately.",
+        "Plan the museum desk closing time around lunch in the heritage dining hall."
+      ]
+    }
+  },
+  "kaigyu-land-takasato": {
+    "area": "takasato",
+    "ja": [
+      "化石展示と発掘体験施設",
+      "旧小学校で、会津が海だった頃の貝とクジラ、海牛を見る",
+      "発掘をするなら予約が先です。展示だけなら地層から貝・クジラ・海牛へと回り、化石の大きさや形の違いを見比べましょう。",
+      "約900万～1000万年前の海を伝える層と、地元で発見された海の哺乳類。",
+      "JR山都駅からタクシー約10分。車は会津坂下ICから約10分、西会津ICから約15分が市の目安で、入口は旧高郷第一小学校です。",
+      "発掘参加者は展示と体験のどちらを先に回りますか？",
+      "予約時刻を基準に到着し、まず受付で参加の順番を聞きます。先に展示を見るなら、受付へ戻る余裕を残しておきましょう。"
+    ],
+    "en": [
+      "Fossil museum and excavation activity centre",
+      "See shells, whales and sea cows from Aizu’s ancient sea in a former school",
+      "Reserve first if you want to dig. For a gallery-only visit, go from the strata to shells, whales and sea cows, comparing specimen sizes and shapes.",
+      "Rock strata from a sea roughly nine to ten million years ago and marine mammals found in Takasato.",
+      "About ten minutes by taxi from JR Yamato Station. The city gives about ten minutes by car from Aizu-Bange IC or fifteen from Nishiaizu IC. Look for the former Takasato First Elementary School.",
+      "Should dig participants go to the galleries or the dig first?",
+      "Arrive for your booked time and ask reception about the order. Leave time to return to the desk if you start with the exhibits."
+    ],
+    "operations": {
+      "phone": "0241-44-2024",
+      "source": "https://www.city.kitakata.fukushima.jp/site/kaigyuu-ibento/",
+      "ja": [
+        "展示9:00～16:30。月曜（祝日の場合は翌平日）と12月29日～1月3日休館。発掘は予約した回に参加。",
+        "一般250円、小学生～高校生100円。化石発掘は入館料に1人350円を加算。",
+        "展示だけなら地層から海牛まで順に回り、発掘を予約した場合は受付時刻に合わせます。"
+      ],
+      "en": [
+        "Exhibitions 09:00–16:30. Closed Mondays (next weekday if a holiday) and December 29–January 3. Join fossil digs at your booked time.",
+        "¥250 general, ¥100 from elementary through high school. A fossil dig costs ¥350 per person in addition to admission.",
+        "Follow the exhibition sequence from strata to sea cows or plan around the time shown on your dig booking."
+      ]
+    }
+  },
+  "wakaki-brick-storehouse": {
+    "area": "city",
+    "ja": [
+      "商店に続くレンガ蔵",
+      "三丁目の商店から奥へ、赤レンガの蔵と縞柿の座敷を見る",
+      "入口は商店側です。買物だけで訪れる場合と蔵を見学する場合で歩く場所が違うので、店員に見学口を聞いてから進みます。",
+      "1904年の赤レンガ蔵と、座敷の縞柿の木目。",
+      "三丁目4786、交差点側の店舗へ。車の場合は商店の駐車案内を確認し、三津谷・若菜家のレンガ蔵と取り違えないでください。",
+      "縞柿の木目はどこで見られますか？",
+      "座敷を見通せる展示室からガラス越しに観察できます。庭側からはレンガの外観を見て、室内とは別に楽しんでください。"
+    ],
+    "en": [
+      "Brick storehouse behind an active shop",
+      "Enter from the Sanchome shop to see red brick and a striped-persimmon room",
+      "Ask the shop staff where to enter the storehouse before going beyond the sales area.",
+      "A 1904 red-brick storehouse and the wood grain of the striped-persimmon room.",
+      "Use the shop at 4786 Sanchome by the intersection. Check the shop’s guidance for parking. The Wakana family’s storehouse is in rural Mitsuya.",
+      "Where can I see the striped persimmon wood?",
+      "Look into the room through the glass from the exhibition area. From the garden side you can view the brick exterior separately."
+    ],
+    "operations": {
+      "phone": "0241-22-0010",
+      "source": "https://www.wakaki-kura.jp/tenpo/",
+      "ja": [
+        "店舗9:00～17:00頃。蔵は店の受付で見学方法を聞いてから進みます。",
+        "買物と蔵見学の受付は店舗。案内付き体験や見学の費用は申し込む際に店へ。",
+        "店舗、庭側のレンガ蔵、ガラス越しの蔵座敷を一続きで見ます。"
+      ],
+      "en": [
+        "The shop opens around 09:00–17:00. Ask staff at the shop before going to the storehouse.",
+        "The shop handles purchases and storehouse access. Ask about costs when arranging a guided activity or visit.",
+        "See the shop, the garden-side brickwork and the room behind glass in one stop."
+      ]
+    }
+  },
+  "yamato-gawa-museum": {
+    "area": "city",
+    "ja": [
+      "酒造資料館と公開蔵",
+      "江戸蔵の梁と大正蔵の展示をたどる寺町の酒造ミュージアム",
+      "江戸蔵から酒造りの道具を見始めると、後から大正蔵と昭和蔵の役割を区別しやすくなります。運転を予定している人は利き酒を控えます。",
+      "醸造・貯蔵に使われた時代の異なる蔵と、雪国の太い梁。",
+      "寺町4761が公開施設の入口です。地図に生産拠点の飯豊蔵が出たら、寺町に行先を戻しましょう。",
+      "カフェを利用する日はどの時間を基準にしますか？",
+      "館とカフェは営業案内が別です。カフェを目当てにするなら先にその営業を確認し、蔵の見学を前後に組みます。"
+    ],
+    "en": [
+      "Brewery museum in former storehouses",
+      "Follow brewing tools and snow-country beams through the Teramachi storehouses",
+      "Start with the Edo storehouse to make sense of the later Taisho and Showa buildings. Choose a tasting only if you are not driving.",
+      "Storehouses from three periods with different roles in brewing and storage, and substantial roof beams.",
+      "Use the public museum entrance at 4761 Teramachi. If a route points to the active Iide brewery, switch the destination back to the museum.",
+      "Which hours should I use if I also want the café?",
+      "The café and museum post separate hours. Plan around the café first if it is the main reason for your stop."
+    ],
+    "operations": {
+      "phone": "0241-22-2233",
+      "source": "https://www.yauemon.co.jp/museum/",
+      "ja": [
+        "公開9:00～16:30、元日休館。カフェと催しは各案内を参照。",
+        "通常の蔵見学は無料。カフェや購入品はそれぞれの料金です。",
+        "江戸蔵の道具から大正蔵へ。催しやカフェを組み合わせるなら時間を別に取ります。"
+      ],
+      "en": [
+        "Open 09:00–16:30. Closed on New Year’s Day. The café and events have their own schedules.",
+        "Standard museum admission is free. Purchases and café orders are priced separately.",
+        "Start with the Edo storehouse tools, then move to the Taisho storehouse. Allow additional time for events or the café."
+      ]
+    }
+  },
+  "kita-no-sato": {
+    "area": "atsushio",
+    "ja": [
+      "国道121号の道の駅",
+      "物産館・食事・日帰り湯を選べる喜多方北側の休憩地",
+      "短い休憩なら物産館、湯に入るなら敷地の奥へ。浴場を予定する日は受付終了時刻を確認してから、食事との順番を決めます。",
+      "国道121号の休憩拠点と日帰り温泉「蔵の湯」。",
+      "国道459号交差点から国道121号で約5km。蔵の湯の駐車場は施設奥の浴場前か西側第3を運営者が案内しています。",
+      "浴場前まで車で行けますか？",
+      "運営者は浴場前駐車場と西側第3駐車場を案内しています。場内を低速で進み、歩いている利用者に気をつけてください。"
+    ],
+    "en": [
+      "Route 121 roadside station",
+      "Choose between regional products, a meal and a day-use bath north of central Kitakata",
+      "For a quick stop, visit the market hall. For the bath, head to the far end and check last admission before deciding when to eat.",
+      "A Route 121 rest stop with the Kura no Yu day-use hot spring.",
+      "Follow Route 121 for about 5 km from the Route 459 junction. The operator directs bath visitors to the lot by the bath or the third car park on the west side.",
+      "Can I drive all the way to the bath entrance?",
+      "Use the car park in front of the bath or the western third car park. Drive slowly and give way to pedestrians."
+    ],
+    "operations": {
+      "phone": "0241-21-1139",
+      "source": "https://www.furusatosinkou.co.jp/spring/",
+      "ja": [
+        "蔵の湯9:00～21:00（最終入館20:00）、原則第1水曜休。売店・食堂は個別の営業時間です。",
+        "蔵の湯は17:00まで中学生以上500円・小学生300円、17:00以降は300円・150円。物産・食事は別会計です。",
+        "休憩、食事、入浴から選びます。浴場の入口は敷地奥です。"
+      ],
+      "en": [
+        "Kura no Yu opens 09:00–21:00, last entry 20:00, and usually closes on the first Wednesday of each month. Shops and dining have separate hours.",
+        "Bath admission before 17:00: ¥500 from middle school age, ¥300 for elementary school children. From 17:00: ¥300 and ¥150. Food and purchases are separate.",
+        "Choose a rest, meal or bath. The bath entrance is at the far end of the site."
+      ]
+    }
+  },
+  "mitsuya-wakana-storehouse": {
+    "area": "city",
+    "ja": [
+      "農家のレンガ蔵",
+      "岩月の三津谷集落で、農家の蔵に残る赤レンガとアーチを見る",
+      "生活道路の車や住民を優先しながら外観を眺めます。内部も見たい場合は、屋敷に入る前に見学の手配を済ませてください。",
+      "農村の住まいに並ぶレンガ蔵と入口のアーチ。",
+      "岩月町宮津字勝耕作3819へ。三丁目の若喜商店とは別住所です。集落では路上をふさがない停車場所を選びます。",
+      "外から見るだけなら何に注目しますか？",
+      "開口部を囲むレンガのアーチを見てください。見える範囲は公道からとし、敷地に入って正面を探さないようにしましょう。"
+    ],
+    "en": [
+      "Rural family brick storehouse",
+      "See brick arches and a family storehouse in the Mitsuya farming hamlet",
+      "Give residents and farm traffic room. Arrange any interior visit before entering the family property.",
+      "Red-brick storehouses beside rural homes and a brick arch around the entrance.",
+      "Navigate to 3819 Katsukōsaku, Miyatsu, Iwatsuki. Wakaki Shoten is at a separate Sanchome address. Stop only where the village road stays clear.",
+      "What should I look for from the road?",
+      "Look at the bricks forming the entrance arch. Stay on public ground instead of entering the property for a front-on view."
+    ],
+    "operations": {
+      "phone": "0241-24-5200",
+      "source": "",
+      "ja": [
+        "公道からの外観見学は日中に。屋敷や蔵の内部を見学したい場合は観光物産協会へ申し込み方法を尋ねます。",
+        "公道からは外観を見学できます。蔵の内部へ入るプランは公開条件と料金を確認して手配してください。",
+        "集落の生活道路を妨げず、アーチやレンガの色を見る短い外観散策から。"
+      ],
+      "en": [
+        "View the exterior from public roads in daylight. Ask the tourism association how to arrange access inside the property.",
+        "Streetside exterior viewing and visits inside the storehouse are separate. Ask about access and fees before arranging an interior visit.",
+        "Start with a short exterior walk to see the arch and bricks, keeping residential roads clear."
+      ]
+    }
+  },
+  "takasato-folk-collection": {
+    "area": "takasato",
+    "ja": [
+      "塩坪の民俗資料室",
+      "高郷の民具を、道具の大きさや形の違いから見ていく",
+      "電話予約の際に塩坪の資料室と伝えてください。展示では道具の持つ部分や作業する部分を見比べ、用途を想像してから説明を読むと楽しめます。",
+      "塩坪の生活資料と、作業によって変わる民具の形。",
+      "高郷町塩坪字川前938へ。上郷の資料館とは別の施設なので、地図の結果も住所で選んでください。",
+      "短時間の見学なら何を見ればよいですか？",
+      "使う材料や作業が違う道具を二つ選び、持ち手と働く部分を比べます。説明を読んで用途を確かめましょう。"
+    ],
+    "en": [
+      "Shiotsubo folk collection",
+      "Read the different shapes and sizes of tools used in Takasato",
+      "Name the Shiotsubo collection when calling. Compare handles and working ends, then use the labels to see what each tool did.",
+      "Objects from village life in Shiotsubo and implements made for different jobs.",
+      "Go to 938 Kawamae, Shiotsubo. Use the address to distinguish it from the public museum in Kamigō.",
+      "What should I look at if I only have a short visit?",
+      "Choose two implements used for different work. Compare how they are held and which end does the work, then check the labels."
+    ],
+    "operations": {
+      "phone": "0241-44-2112",
+      "source": "",
+      "ja": [
+        "事前連絡制で9:00～16:30。土日祝日、12月28日～1月4日は休館。",
+        "入館無料。塩坪の民俗資料室と伝えて事前連絡します。",
+        "見学日時と入口をまず決め、上郷の資料館とは別に移動します。"
+      ],
+      "en": [
+        "09:00–16:30 by advance arrangement. Closed weekends, national holidays and December 28–January 4.",
+        "Free admission. Name the Shiotsubo Folk Collection when calling ahead.",
+        "Confirm when and where to enter. The Kamigō museum is a separate stop."
+      ]
+    }
+  },
+  "ganjoji": {
+    "area": "city",
+    "ja": [
+      "会津大仏の寺院",
+      "上三宮で阿弥陀三尊の配置と、境内の花木を見て回る",
+      "堂内拝観が目的なら寺への予約が先です。外から眺める時間を取るなら、参道と堂を見渡せる境内の通路を使いましょう。",
+      "会津大仏と呼ばれる阿弥陀三尊と、季節の花木。",
+      "喜多方駅から車で約15分が広域観光案内の目安。検索は上三宮の願成寺・会津大仏を指定します。",
+      "境内のお参りと堂内拝観は同じですか？",
+      "阿弥陀堂で説明を受ける堂内拝観は予約が必要です。境内を回る場合も、参拝の通路を空けましょう。"
+    ],
+    "en": [
+      "Temple of the Aizu Great Buddha",
+      "See the Amida triad and flowering temple grounds in Kamisanmiya",
+      "Reserve first if the hall interior is the reason for your visit. Give worshippers space on the approach and use open paths to view the grounds.",
+      "The Amida figures known as the Aizu Great Buddha and trees and shrubs with seasonal flowers.",
+      "Aizu’s regional guide gives about 15 minutes by car from Kitakata Station. Search for Ganjōji and the Aizu Great Buddha in Kamisanmiya.",
+      "Is visiting the grounds the same as entering Amida Hall?",
+      "A guided visit inside Amida Hall is by reservation. When visiting the grounds, keep the approach clear for worshippers."
+    ],
+    "operations": {
+      "phone": "0241-22-1565",
+      "source": "",
+      "ja": [
+        "会津の広域観光案内では7:00～17:00。団体参拝と堂内拝観は予約制。",
+        "広域観光案内では拝観布施300円。阿弥陀堂の説明付き見学は寺へ予約時に料金を確認します。",
+        "境内の花木と、予約した阿弥陀堂の見学を分けて計画します。"
+      ],
+      "en": [
+        "Aizu’s regional guide lists 07:00–17:00. Groups and interior visits require reservations.",
+        "The regional guide lists a ¥300 donation. Ask the temple for the charge when booking a guided visit to Amida Hall.",
+        "Plan the grounds and a reserved visit inside Amida Hall separately."
+      ]
+    }
+  },
+  "nitchu-line-museum": {
+    "area": "atsushio",
+    "ja": [
+      "旧駅舎の鉄道記念館",
+      "旧熱塩駅の駅舎と保存車両から、日中線の北の終着を知る",
+      "駅舎で路線の資料を見てから屋外の保存車両へ。駅から約20分のタクシーが目安なので、帰りの迎えも降車時に手配しておきます。",
+      "昭和初期の駅舎、保存車両と鉄道建設を伝える資料。",
+      "JR喜多方駅でタクシーを手配し、旧熱塩駅の入口を指定。市街地の桜並木やSL広場を目的地にしないでください。",
+      "閉館ぎりぎりならどこを先に見ますか？",
+      "開館時間内に駅舎の展示を先に見ましょう。見学後は車両周辺の立入表示に従い、帰りの車に間に合うように戻ります。"
+    ],
+    "en": [
+      "Railway museum at a former terminus",
+      "Read the history of the Nitchū Line in former Atsushio Station and its preserved vehicles",
+      "Start with the route records inside and then see the vehicles outdoors. Allow about 20 minutes by taxi from Kitakata Station and arrange your pickup at drop-off.",
+      "An early Shōwa station building, preserved vehicles and records of building the railway.",
+      "Take a taxi from JR Kitakata Station to former Atsushio Station. The downtown cherry path and its steam locomotive are separate destinations.",
+      "What should I see first if I arrive close to closing?",
+      "See the indoor exhibits before they close. Outdoors, follow the posted access restrictions and leave time to meet your pickup."
+    ],
+    "operations": {
+      "phone": "0241-36-2111",
+      "source": "https://www.city.kitakata.fukushima.jp/soshiki/bunka/1150.html",
+      "ja": [
+        "9:00～16:00。月曜と12月29日～1月3日は休館。",
+        "入館無料。",
+        "駅舎内の資料と屋外の保存車両を順に見ます。喜多方駅との往復は別に確保してください。"
+      ],
+      "en": [
+        "09:00–16:00. Closed Mondays and December 29–January 3.",
+        "Free admission.",
+        "See the station displays and outdoor vehicles in sequence. Set aside time for transfers from and back to Kitakata Station."
+      ]
+    }
+  },
+  "shingu-kumano": {
+    "area": "city",
+    "ja": [
+      "神社と国指定重要文化財",
+      "茅葺の長床を正面と脇から見て、44本の柱列をたどる",
+      "正面で屋根全体を眺め、次に脇から列を見通すと、吹き抜けの空間が分かります。祭事がある日は参拝する人の通り道を優先してください。",
+      "国指定重要文化財の長床、大イチョウと宝物殿。",
+      "慶徳町新宮字熊野2258へ。福島県観光案内ではJR喜多方駅からタクシー約10分、駐車場ありと案内しています。",
+      "雨の日は長床のどこを見るとよいですか？",
+      "通行できる範囲で深い軒と柱の間隔を見てみましょう。軒下が参拝の通路になっている場所では立ち止まらず譲ってください。"
+    ],
+    "en": [
+      "Shrine and nationally designated cultural property",
+      "View Nagatoko’s thatched roof from the front, then follow its 44 columns from the side",
+      "Start with the whole roof and look along the posts from the side to read the open structure. Give worshippers priority during ceremonies.",
+      "Nagatoko, a nationally designated Important Cultural Property, plus the large ginkgo and treasury.",
+      "Use 2258 Kumano, Shingu, Keitoku. Fukushima’s tourism guide gives about ten minutes by taxi from JR Kitakata Station and lists parking.",
+      "What should I look for in the rain?",
+      "From an open path, look at the deep eaves and spacing of the columns. Keep the sheltered approach clear for worshippers."
+    ],
+    "operations": {
+      "phone": "0241-23-0775",
+      "source": "https://www.kitakata-kanko.jp/?page_id=1992",
+      "ja": [
+        "拝観8:30～17:00。12～3月の宝物殿は土日祝日の9:00～16:00、団体の平日は予約制。",
+        "大人300円、高校生200円、中学生以下無料。",
+        "長床を正面と側面から見て、宝物殿は公開日程に合わせて回ります。"
+      ],
+      "en": [
+        "Viewing hours 08:30–17:00. From December to March the treasury opens 09:00–16:00 on weekends and holidays. Weekday groups need a reservation.",
+        "¥300 for adults, ¥200 for high school students, free through middle school.",
+        "View Nagatoko from the front and side, and include the treasury on a day when it opens."
+      ]
+    }
+  },
+  "kitakata-kura-no-sato": {
+    "area": "city",
+    "ja": [
+      "移築した蔵と民家の博物館",
+      "中庭を一周しながら、店・醸造・穀物の蔵を見比べる",
+      "受付で配置図を見て、店蔵から醸造蔵へ。旧外島家住宅と旧手代木家住宅にも寄ると、町なかで見る蔵や民家の違いが分かります。",
+      "移築した店蔵・味噌蔵・穀物蔵と、県指定の旧外島家・旧手代木家住宅。",
+      "押切二丁目109、喜多方プラザ南側。JR喜多方駅から徒歩約15分で、車の場合はプラザと共用の駐車場を使います。",
+      "美術館も同じ日に回ると入場料は変わりますか？",
+      "運営者は当日の美術館観覧券を蔵の里で提示すると個人料金から50円引きと案内しています。先に美術館を回ると使えます。"
+    ],
+    "en": [
+      "Open-air museum of relocated storehouses and homes",
+      "Circle the courtyard and compare storehouses for trade, brewing and grain",
+      "Pick up the site plan, then move from the merchant storehouse to the brewing exhibits. Include the former Tojima and Teshirogi residences to compare kura with traditional homes.",
+      "Relocated merchant, miso and grain storehouses, and two residences designated by Fukushima Prefecture.",
+      "Use 109 Oshikiri 2-chome, south of Kitakata Plaza. It is about 15 minutes on foot from JR Kitakata Station. Drivers can use the shared Plaza car park.",
+      "Does visiting the art museum on the same day affect my admission?",
+      "The operator lists ¥50 off individual admission on showing a same-day art museum ticket. Visit the art museum first to use it."
+    ],
+    "operations": {
+      "phone": "0241-22-6592",
+      "source": "https://www.furusatosinkou.co.jp/sato/",
+      "ja": [
+        "9:00～17:00、最終入館16:30。12月29日～1月3日は休館。",
+        "一般・大学生400円、小・中・高校生200円。20名以上の団体は350円・150円。",
+        "中庭を囲む蔵と民家を一巡。ガイド案内を希望する場合は3日前までに申し込みます。"
+      ],
+      "en": [
+        "09:00–17:00, last admission 16:30. Closed December 29–January 3.",
+        "¥400 general and university students, ¥200 for elementary through high school. Groups of 20 or more pay ¥350 and ¥150 respectively.",
+        "Circle the courtyard to compare the buildings. Apply at least three days ahead for a guided visit."
+      ]
+    }
+  },
+  "nicchu-dam": {
+    "area": "atsushio",
+    "ja": [
+      "押切川上流のロックフィルダム",
+      "石を積んだ堤体と貯水池を、公開されている側から眺める",
+      "管理所と公園は別の場所として県の案内図で確認。予約見学と外からの立ち寄りを分け、堤頂が閉鎖された日は川岸へ迂回しないでください。",
+      "石で覆われた堤体と、洪水調節・利水・発電を担う設備。",
+      "熱塩加納町の日中ダム管理所へ車で。公園へは県の周辺図を使い、閉鎖中の道路や管理区域には進まないでください。",
+      "見学を申し込むなら何日前に準備しますか？",
+      "県は電話で日程を相談して、希望日の2週間前までに申込書を提出するよう案内しています。"
+    ],
+    "en": [
+      "Rockfill dam on the upper Oshikiri River",
+      "See the rock-faced embankment and reservoir from the public side",
+      "Locate the management office and park separately on the prefectural map. Plan a booked tour separately from outdoor viewing. Never bypass a closed crest road via the riverbank.",
+      "A stone-faced embankment and infrastructure for flood control, water supply and power generation.",
+      "Drive to the Nicchu Dam Management Office in Atsushio-Kanō. Use the prefectural area map for the park and respect closed roads and operational areas.",
+      "How early should I arrange a tour?",
+      "Fukushima Prefecture asks visitors to agree on a date by phone and submit the form at least two weeks before the visit."
+    ],
+    "operations": {
+      "phone": "0241-36-2014",
+      "source": "https://www.pref.fukushima.lg.jp/sec/41353a/nittyuu-kengaku1.html",
+      "ja": [
+        "管理所の見学は日程を電話で相談し、2週間前までに申込書を提出。外観見学は積雪時の堤頂道路閉鎖に従います。",
+        "外観の立ち寄りと管理施設の予約見学は別です。団体での所要や見学条件は申込時に管理所へ。",
+        "車で管理所と公園の位置を分けて回り、閉鎖中の堤頂道路や増水した川には近づきません。"
+      ],
+      "en": [
+        "Arrange a tour date by phone and submit the form at least two weeks ahead. Respect crest-road closures during snow when viewing the exterior.",
+        "Exterior viewing and an arranged tour of the management facilities are separate. Ask the office about arrangements for your group when booking.",
+        "Locate the office and park separately, and keep away from closed crest roads and rising water."
+      ]
+    }
+  }
+}
