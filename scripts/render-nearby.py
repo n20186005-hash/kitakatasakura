@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urlencode
 
 from nearby_guide_content import LEGACY_LOCATIONS, blocks, faq_items, map_url, update_existing
+from nearby_visitor_layout import LEGACY_ADDRESS, restore_legacy, visitor_page
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
@@ -133,7 +134,8 @@ def render_destination(record, lang, *, preview):
 <h2>{faq}</h2>
 {faq_entries}
 <p><a href="{route(lang)}">{directory}</a></p>"""
-    return document(lang, slug, title, highlight, body, head, preview=preview)
+    return visitor_page(document(lang, slug, title, highlight, body, head, preview=preview),
+                        slug, lang, location, maps, source)
 
 
 def write(lang, slug, content):
@@ -169,7 +171,10 @@ def main():
             write(lang, record[0], render_destination(record, lang, preview=preview))
         for slug in LEGACY_LOCATIONS:
             path = PUBLIC / route(lang, slug).strip("/") / "index.html"
-            write(lang, slug, update_existing(path.read_text(), slug, lang, preview=preview))
+            original = restore_legacy(path.read_text(), slug, lang)
+            enriched = update_existing(original, slug, lang, preview=preview)
+            location = LEGACY_ADDRESS[slug][0 if lang == "ja" else 1]
+            write(lang, slug, visitor_page(enriched, slug, lang, location, map_url(slug), ""))
         write(lang, "", render_directory(records, lang, preview=preview))
 
 
